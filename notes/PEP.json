@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-03",
+  "source": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+  "business": "PepsiCo makes, distributes and sells snacks, foods and beverages such as Lay's, Doritos, Gatorade and Pepsi in more than 200 countries and territories. It earns from finished goods sold through its own operations and others, and from beverage concentrate sold to bottlers.",
+  "financials": "Revenue rose 2% to $93.9 billion in 2025, with effective pricing up 4% and organic volume down 2%. GAAP operating profit fell 11% to $11.5 billion, mainly from $1.9 billion of impairment and other charges (largely Rockstar-related in beverages) and $964 million of restructuring, while core operating profit rose 1.5% to $14.9 billion. Operating cash flow was $12.1 billion and capex $4.4 billion, with debt up to $49.2 billion against $20.4 billion of equity. Trailing figures are stronger ($10.9 billion net income versus $8.2 billion for 2025), and the extract's liquidity section was empty.",
+  "risks": [
+    "Demand may weaken from GLP-1 drugs, health concerns, affordability pressure and changes to benefit programs such as SNAP.",
+    "Tariffs and commodity costs such as dairy, potatoes and cooking oil are squeezing segment profits.",
+    "North American volumes are declining, and PepsiCo Foods North America profit fell 7% in 2025.",
+    "Weak acquired or owned brands can lead to further impairments, as Rockstar did."
+  ],
+  "view": "The filing partly supports Undervalued, since 2025 GAAP profit was depressed by charges and core profit still grew slightly. The $195 fair value versus a $142 price looks demanding for a company with about 2% organic growth, falling volumes and high debt, and recurring restructuring and impairment charges should not all be treated as one-offs."
+}

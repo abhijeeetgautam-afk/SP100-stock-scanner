@@ -1,0 +1,13 @@
+{
+  "filed": "2026-11-03",
+  "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+  "business": "Apple designs and sells iPhones, Macs, iPads, wearables and accessories, and earns a growing share of revenue from services such as advertising, AppleCare, cloud, digital content and payments. In fiscal 2026 the iPhone brought in $254.1 billion and services $123.3 billion of $478.8 billion in sales.",
+  "financials": "Revenue rose 15% to $478.8 billion, led by iPhone (up 21%) and Greater China (up 28%), while net income rose to $132.2 billion from $112.0 billion. Gross margin improved to 48.8% from 46.9%, helped by product mix and tariff refunds (amount not given in the extract), although research and development spending jumped 32% to $45.8 billion, partly for AI. Free cash flow was about $136.1 billion and the company spent $85.8 billion on buybacks and $15.7 billion on dividends. Cash and securities of $136.9 billion exceed debt of $80.1 billion, but manufacturing purchase obligations are large at $89.7 billion.",
+  "risks": [
+    "Memory, storage and advanced chips are in short supply and getting more expensive, and Apple expects the pressure on memory and storage to intensify.",
+    "Most manufacturing is done by outsourced partners in China, India, Japan, South Korea, Taiwan and Vietnam, leaving it exposed to tariffs, export controls and geopolitical disruption.",
+    "Many critical components come from single or limited sources, so a disruption at one supplier could halt product availability.",
+    "Price increases taken to offset higher costs may not be enough and could reduce demand."
+  ],
+  "view": "The filing shows an unusually strong year with very high cash generation, so the Overvalued rating is about price (about 38 times earnings) rather than business quality. The caution has some support because tariff refunds flattered margins, component costs are rising and management expects gross margin volatility and downward pressure. The model may understate momentum, since three-year revenue growth of 7.7% is well below the latest 15%, though one year does not show that pace will last."
+}

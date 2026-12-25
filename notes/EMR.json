@@ -1,0 +1,13 @@
+{
+  "filed": "2026-11-09",
+  "source": "https://www.sec.gov/Archives/edgar/data/32604/000003260426000054/emr-20260930.htm",
+  "business": "Emerson is an automation company selling control systems, industrial software, test and measurement equipment, intelligent devices and related products to process, hybrid and discrete manufacturers.",
+  "financials": "Sales rose 5% to $19.0 billion in fiscal 2026 (underlying 4%, mostly price), with gross margin up to 53.4% from 52.8% and net income up 19% to $2.69 billion. Operating cash flow of $4.0 billion less $443 million of capital spending gave about $3.5 billion of free cash flow. Debt eased to $12.2 billion from $13.1 billion after the 2025 AspenTech buyout, against $20.7 billion of equity. Fiscal 2023's $13.2 billion net income is not comparable given the portfolio changes that year, and 2026 includes a small tariff refund benefit.",
+  "risks": [
+    "Sales in China fell 7% on an underlying basis in 2026, and international underlying growth was only 1%.",
+    "Software renewal timing and the Middle East conflict reduced 2026 sales volume by about 1%.",
+    "The reshaped, narrower portfolio, including National Instruments and AspenTech, may be more volatile and may not deliver the expected growth and benefits.",
+    "Most manufacturing facilities are outside the U.S., exposing production to conflicts, unrest and policy changes."
+  ],
+  "view": "The filing broadly supports the Fairly valued rating, with good margins and cash flow but only modest underlying growth. The 34 times GAAP P/E is inflated by acquisition amortization (price is about 25 times adjusted EPS of $6.59), so the model's $150 fair value could be slightly low."
+}

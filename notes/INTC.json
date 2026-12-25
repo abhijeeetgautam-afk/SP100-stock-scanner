@@ -1,0 +1,13 @@
+{
+  "filed": "2026-01-23",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+  "business": "Intel makes money mainly by selling processors and related chips for PCs and data centers. It runs its own factories and is trying to build a contract manufacturing (foundry) business for outside customers.",
+  "financials": "Revenue fell from $79.0 billion in 2021 to $52.9 billion in 2025, recovering to $59.9 billion in the twelve months to September 2026. Net loss was $18.8 billion in 2024 and $267 million in 2025, the latter helped by a $5.6 billion gain on selling control of Altera, and the trailing loss is $12.0 billion despite a slightly positive operating margin, which the extract does not explain. In 2025 capital spending of $14.6 billion exceeded operating cash flow of $9.7 billion, while debt was $46.6 billion against $114.3 billion of equity. Funding came partly from new shares and warrants to the U.S. government and share sales to SoftBank ($2.0 billion) and NVIDIA ($5.0 billion).",
+  "risks": [
+    "Without a significant external customer for its next 14A manufacturing process, Intel may pause or drop it and later leading-edge nodes.",
+    "Intel has lost share in PC and data center processors and has not become a meaningful player in AI graphics processors.",
+    "Factory wafer supply constraints limited sales in late 2025 and were expected to persist into 2026.",
+    "Shares and warrants issued to the U.S. government and strategic investors dilute existing holders, with an extra warrant triggered if Intel gives up majority ownership of its foundry."
+  ],
+  "view": "The filing supports the Overvalued rating on current fundamentals: losses, heavy capital needs, an uncertain foundry plan and a trailing price to free cash flow of about 80. The model ($38.31 against $57.07) relies on depressed, cyclical and one-off-laden results, so it could badly understate or overstate a turnaround."
+}

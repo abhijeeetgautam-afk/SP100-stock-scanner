@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-11",
+  "source": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm",
+  "business": "Bristol Myers Squibb discovers, makes and sells prescription medicines, mainly in cancer, blood disorders, immunology and heart disease, including Opdivo, Eliquis and Orencia. About 69% of 2025 revenue came from the United States.",
+  "financials": "Revenue was flat at $48.2 billion in 2025, as growth from newer drugs and Eliquis offset generic losses elsewhere. Net income was $7.05 billion after an $8.95 billion loss in 2024, mainly because acquired research charges, amortization and impairments were lower. Operating cash flow was $14.2 billion and capital spending $1.3 billion, while TTM free cash flow is lower at $9.3 billion. Debt was $45.1 billion against $18.5 billion of equity, and the company targets about $2.0 billion of cost savings by the end of 2027.",
+  "risks": [
+    "Generic competition, led in 2026 by Revlimid and Pomalyst in the US, is expected to keep eroding older product sales.",
+    "Medicare price setting applies to Eliquis from 2026 and Pomalyst from 2027, and Orencia has been selected for 2028.",
+    "A US government agreement requires free Eliquis for Medicaid and steep cash-pay discounts on several drugs.",
+    "Wider use of the 340B discount program has been reducing revenue and margins."
+  ],
+  "view": "The filing challenges the size of the Undervalued gap: generic erosion and government pricing suggest past earnings and cash flow may overstate future levels. A P/E near 12.6 and a 4.4% dividend yield may reflect that risk rather than a mispricing, and the $98 fair value depends on whether newer drugs and the pipeline can replace lost sales. Low confidence is appropriate."
+}

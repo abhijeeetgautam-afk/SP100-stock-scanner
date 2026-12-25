@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-26",
+  "source": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000014/duk-20251231.htm",
+  "business": "Duke Energy is a regulated utility that earns returns set by state commissions for delivering electricity to about 8.7 million customers in the Southeast and Midwest, plus a natural gas utility business.",
+  "financials": "Revenue rose to $31.7 billion in 2025 from $30.1 billion and net income to $4.9 billion from $4.4 billion, which the company attributes to recovering infrastructure investment and service-area growth, partly offset by higher operating costs. Operating cash flow was flat at $12.3 billion while capital spending rose to $14.0 billion, leaving free cash flow negative. Debt reached $89.8 billion against $51.8 billion of equity. Planned spending of $17.75 billion in 2026, $19.5 billion in 2027 and $21.2 billion in 2028 is to be helped by a $6 billion minority investment in Duke Energy Florida, a $2.48 billion sale of the Tennessee gas business (both pending at filing) and equity forward sales.",
+  "risks": [
+    "State regulators may deny or delay recovery of costs and investments, or lower allowed returns.",
+    "Building new generation could be delayed or cost more because of resource, labor, permitting or unproven technology constraints.",
+    "Major storms, such as the 2024 hurricanes, cause heavy damage and require extra financing before costs are recovered.",
+    "Losing or reducing nuclear production tax credits would limit the cost benefits Duke expects to pass to customers."
+  ],
+  "view": "The filing supports the steady, regulated growth behind an Undervalued rating but challenges the size of the gap ($165.76 fair value against $129.14), which the model itself marks Low confidence. Negative free cash flow, heavy debt and new share issuance could be underweighted if the model leans on earnings or cash-flow-proxy multiples."
+}

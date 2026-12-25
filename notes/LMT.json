@@ -1,0 +1,13 @@
+{
+  "filed": "2026-01-29",
+  "source": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm",
+  "business": "Lockheed Martin designs, builds and sustains military aircraft, missiles, mission systems and space systems through four segments. In 2025, 72% of sales came from the U.S. Government and 28% from international customers, and the F-35 alone was 27% of sales.",
+  "financials": "Sales rose from $67.6 billion in 2023 to $75.0 billion in 2025 (up about 6% in the last year), but net earnings fell from $6.9 billion to $5.0 billion over the same period. Operating profit recovered to $7.7 billion from $7.0 billion in 2024 (about 10.3% of sales), despite losses booked ahead on a classified contract and helicopter programs, while a non-cash $479 million pension settlement charge also hit 2025 earnings. Operating cash flow was $8.6 billion and capital spending $1.6 billion, and trailing figures are stronger, with $6.5 billion of net income and $8.4 billion of free cash flow. Debt rose to $21.7 billion against $6.7 billion of equity, interest expense was $1.1 billion, and the extract's liquidity section was empty.",
+  "risks": [
+    "Heavy reliance on U.S. defense budgets means appropriation delays, shutdowns, continuing resolutions or shifting priorities can reduce or defer orders.",
+    "The F-35 faces ongoing reviews of performance, cost, schedule and supplier delivery, so cuts or delays would matter greatly.",
+    "Complex programs can generate large reach-forward losses, as the 2025 charges on a classified contract and helicopter programs showed.",
+    "An executive order could limit dividends, buybacks and executive pay for contractors the Department of War finds are missing performance requirements."
+  ],
+  "view": "The filing is broadly compatible with a Fairly valued rating, although the model's fair value of about $724 sits roughly 16% above the $625 price, so the label leans toward some upside. 2025 earnings were held down by program losses and the pension charge, but further contract losses could recur, and the very high return on equity mostly reflects a small equity base."
+}

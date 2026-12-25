@@ -1,0 +1,13 @@
+{
+  "filed": "2026-01-15",
+  "source": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+  "business": "Adobe sells subscription software for creating content and documents (such as Photoshop, Acrobat and Express) and for managing marketing and customer experiences. Subscriptions were 96% of fiscal 2025 revenue.",
+  "financials": "Fiscal 2025 revenue rose 11% to $23.8 billion and net income rose 28% to $7.1 billion, with operating expenses roughly flat. Operating cash flow was $10.0 billion on very low capital spending of $179 million, though the growth rate is flattered by a $1 billion Figma termination fee paid in 2024. Debt rose to $6.2 billion while equity fell to $11.6 billion. Annualized recurring revenue grew 11.5% to $25.2 billion and remaining performance obligations grew 13% to $22.5 billion.",
+  "risks": [
+    "Generative and agentic AI tools from established and new competitors could take users from Adobe's creative and document products or force lower prices.",
+    "Heavy AI investment and computing costs could squeeze margins if customers do not adopt or pay for the new features.",
+    "Use of third-party AI models brings risk of copyright claims, and other companies may restrict Adobe's access to those models.",
+    "Evolving AI laws such as the EU AI Act could raise costs, limit offerings or lead to fines."
+  ],
+  "view": "Recurring revenue, double-digit growth and strong cash flow support the Undervalued direction at about 11 times earnings and 8 times free cash flow. The fair value of $471, more than double the $209 price, assumes past economics persist and likely gives too little weight to AI disruption, which the low multiple suggests the market is worried about. The filing cannot settle that question."
+}

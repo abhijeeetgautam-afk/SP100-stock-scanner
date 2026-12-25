@@ -1,0 +1,13 @@
+{
+  "filed": "2026-01-29",
+  "source": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
+  "business": "GE Aerospace designs and sells commercial and military jet engines and aircraft systems, then earns much of its money servicing them and selling spare parts. Services are about 70% of revenue, supported by an installed base of roughly 50,000 commercial and 30,000 military engines.",
+  "financials": "Revenue rose to $45.9 billion in 2025 from $38.7 billion and net income to $8.7 billion from $6.6 billion. Operating cash flow jumped to $8.5 billion from $4.7 billion, against $1.3 billion of capital spending. Debt was $20.5 billion against $18.7 billion of equity. Figures before 2025 swing widely, including a 2021 loss, and the extract did not include the management discussion, so margins by segment and the reasons for these changes are not covered.",
+  "risks": [
+    "A safety, quality or durability problem in its engines could bring large costs and reputational damage.",
+    "Results depend on executing the LEAP engine production ramp and expanding repair capacity despite supply constraints.",
+    "Demand relies on the health of airlines and airframers and on air travel.",
+    "Run-off insurance operations and the Bank BPH mortgage portfolio in Poland may require more capital."
+  ],
+  "view": "The filing challenges the High confidence of the Overvalued rating more than its direction: a large engine base and the coming rise in LEAP shop visits point to long-lived service revenue that a multiple-based model may underweight. Still, a P/E of about 41 and price of $360.12 against $217.43 fair value leave little room for setbacks, and the extract lacks the discussion needed to test future growth."
+}

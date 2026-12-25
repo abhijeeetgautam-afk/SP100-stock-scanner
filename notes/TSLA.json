@@ -1,0 +1,13 @@
+{
+  "filed": "2026-01-29",
+  "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+  "business": "Tesla mainly sells and leases electric vehicles and energy storage and solar products, plus related services, software subscriptions and regulatory credits. It is investing in self-driving, a Robotaxi service and humanoid robots.",
+  "financials": "Revenue fell from $97.7 billion in 2024 to $94.8 billion in 2025 and net income from $7.1 billion to $3.8 billion, down from $15.0 billion in 2023. TTM revenue is $103.6 billion, but operating margin is only 3.3% and net income $3.2 billion. Operating cash flow was $14.7 billion and capital spending $8.5 billion in 2025; cash and investments were $44.1 billion against $6.6 billion of debt. Management expects capital spending above $20 billion in 2026.",
+  "risks": [
+    "Growth depends on delivering autonomous driving, Cybercab and Optimus, which may face delays or weak adoption.",
+    "Removal of U.S. electric vehicle tax credits may reduce demand.",
+    "Tariffs and policy changes could raise costs, with a relatively larger effect on the energy storage business and its battery cells.",
+    "Planned capital spending above $20 billion may require funding beyond operating cash flow."
+  ],
+  "view": "Current results support the Overvalued rating: earnings have fallen sharply and the P/E is above 400. The price appears to rest on AI, Robotaxi and robotics outcomes that a model built on reported figures cannot value well, so the fair value estimate is highly uncertain despite High confidence."
+}

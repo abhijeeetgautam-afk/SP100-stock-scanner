@@ -1,0 +1,13 @@
+{
+  "filed": "2026-01-27",
+  "source": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/gm-20251231.htm",
+  "business": "GM designs, builds and sells trucks, SUVs, cars and parts under Chevrolet, GMC, Cadillac and Buick, with profits leaning heavily on full-size gasoline pickups and SUVs, and it has joint-venture stakes in China. Its GM Financial arm earns lease and loan income from vehicle financing.",
+  "financials": "Revenue grew from $127.0 billion in 2021 to $187.4 billion in 2024, then slipped 1.3% to $185.0 billion in 2025. Net income fell to $3.2 billion from $7.2 billion as GM took $7.9 billion of charges to scale back electric vehicle capacity and absorbed $3.1 billion of tariff costs, and North America adjusted operating margin dropped from 9.2% to 6.8%. Operating cash flow was $26.9 billion with $9.3 billion of capital spending, and debt was $131.6 billion against $61.1 billion of equity, figures heavily affected by the lending arm. For 2026 management guided to net income of $10.3 to $11.7 billion, while the twelve months to September 2026 show $3.9 billion.",
+  "risks": [
+    "Near-term profit depends heavily on full-size gasoline pickups and SUVs.",
+    "Tariffs are expected to cost $3.0 to $4.0 billion in 2026.",
+    "Slower electric vehicle adoption could force more capacity cuts, and management expects further material supplier-related charges in 2026.",
+    "Warranty and recall costs rose in 2025, and GM Financial is exposed to used-vehicle prices through about $25 billion of lease residual values."
+  ],
+  "view": "The filing supports some recovery case, since much of the 2025 earnings drop came from electric vehicle charges, but the model's fair value of $173.63 against a $91.67 price is likely too high. Lending-arm debt and cash flows distort the free cash flow measures, autos are cyclical, and the low trailing price to free cash flow should not be taken at face value. Low confidence is warranted."
+}

@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-24",
+  "source": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm",
+  "business": "Danaher sells instruments, consumables, software and services in biotechnology (especially making biologic drugs), life sciences research and medical diagnostics. A high share of sales is recurring.",
+  "financials": "Sales rose 3% to $24.6 billion in 2025 (core growth 2%), still below the $26.6 billion of 2022. Operating margin fell to 19.1% from 20.4%, largely on impairment charges, and net income slipped to $3.6 billion from $3.9 billion. Operating cash flow of $6.4 billion and capital spending of $1.2 billion left about $5.3 billion of free cash flow, well above net income. Debt rose to $18.4 billion from $16.0 billion against $52.5 billion of equity, and trailing sales and net income have improved to $25.6 billion and $4.3 billion.",
+  "risks": [
+    "China policy changes have hurt Diagnostics, and core revenue in China declined by a mid-single-digit rate in 2025.",
+    "U.S. cuts to government agencies, research grants and programs may weaken demand, with Life Sciences growth expected to stay below historical levels.",
+    "Tariffs added somewhat under $300 million of cost in 2025, and further tariffs or Chinese export restrictions may not be fully offset.",
+    "Weak markets or products can lead to more impairments of acquired intangible assets, as happened in 2025."
+  ],
+  "view": "Slow core growth and a trailing P/E of about 39 broadly support the Overvalued rating. The model may overstate the gap, however, because GAAP earnings carry large acquisition amortization and 2025 impairments, while cash flow is much stronger and bioprocessing consumables demand is recovering."
+}

@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-13",
+  "source": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm",
+  "business": "Amgen discovers, makes and sells biotech and other medicines, including Prolia, Repatha, Otezla, ENBREL, EVENITY and rare-disease drugs gained with the Horizon acquisition. Nearly all revenue comes from product sales, mostly in the U.S.",
+  "financials": "Product sales grew 10% in 2025 to $35.1B (total revenue $36.8B), led by Repatha (up 36%), EVENITY (up 34%) and TEZSPIRE (up 52%), while ENBREL fell 33% on lower net price. Net income rose to $7.7B from $4.1B as cost of sales dropped with lower acquisition-related expense, although R&D rose 22% and other operating expense reached $1.3B. Operating cash flow was $10.0B and capital spending $1.9B. The company retired $6.0B of debt (with a $264M one-off gain) but still had $54.6B of debt against $9.1B of cash and $8.7B of equity.",
+  "risks": [
+    "U.S. and some European patents for Prolia ($4.4B of 2025 sales) and XGEVA ($2.1B) have expired, and the company expects faster erosion from biosimilars in 2026.",
+    "Pricing pressure is heavy: ENBREL net price fell 36% in 2025 and Otezla faces Medicare price setting from 2027.",
+    "Growth depends partly on pipeline success, including MariTide, which is still in Phase 3 trials.",
+    "Debt from the Horizon acquisition remains large, and a credit rating downgrade could affect future financing."
+  ],
+  "view": "The filing broadly fits a Fairly valued, Low confidence call: growth and cash flow are strong, but known patent and price erosion make the trailing figures an uncertain guide. High debt and thin equity distort return on equity and price-to-book, and acquisition accounting affects GAAP earnings; the extract did not include the full risk factor section, so risks above come from the business results and liquidity discussion."
+}

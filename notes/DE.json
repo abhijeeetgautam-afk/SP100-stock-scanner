@@ -1,0 +1,13 @@
+{
+  "filed": "2026-12-17",
+  "source": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+  "business": "Deere makes and sells farm, turf, construction and forestry equipment through dealers. Its John Deere Financial arm earns interest and lease income by financing customers and dealers.",
+  "financials": "Revenue rose 4% to $47.7 billion in fiscal 2026 but remains well below the $61.3 billion of fiscal 2023, and net income slipped to $4.86 billion from $5.03 billion (peak $10.17 billion) as material costs, tariffs and taxes outweighed price gains. Large agriculture sales fell 9% and its operating margin dropped to 11.3% from 15.4%, while small agriculture and turf sales grew 15% and construction and forestry 22%. Operating cash flow fell to $6.0 billion from $7.5 billion, with $1.1 billion of capital spending; the company forecasts flat equipment-operations cash flow and $1.5 billion of capital spending in 2027. The lending arm makes debt large, with $18.1 billion of borrowing payments due within a year.",
+  "risks": [
+    "Farm equipment demand is cyclical and depends on crop prices, farm income, trade policy and financing costs.",
+    "Direct incremental tariff costs were about $750 million in fiscal 2026, net of recoveries, and may continue.",
+    "Construction demand was helped by data center and infrastructure spending, which could slow or reverse.",
+    "Credit losses could rise at the finance arm, where the allowance already increased mainly on construction and forestry accounts."
+  ],
+  "view": "The filing partly challenges the Low-confidence Overvalued rating: management believes the agricultural cycle bottomed in 2026, so a model anchored on current earnings may understate normal earning power. The gap between the $641.24 price and $375.46 fair value, and a P/E near 36, still assume a recovery that the filing says is not guaranteed, and the finance arm distorts the model's debt and cash-flow measures."
+}

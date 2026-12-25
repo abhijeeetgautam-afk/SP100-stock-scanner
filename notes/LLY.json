@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-12",
+  "source": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+  "business": "Eli Lilly discovers, makes and sells prescription medicines in about 90 countries. Its diabetes and obesity drugs Mounjaro and Zepbound supplied 56% of 2025 revenue, with other products including cancer treatments.",
+  "financials": "Revenue rose 45% to $65.2 billion in 2025, driven by volume and partly offset by lower realized prices, and net income nearly doubled to $20.6 billion. TTM revenue is $86.5 billion with net income of $27.6 billion. Operating cash flow was $16.8 billion in 2025 and capital spending $7.8 billion as manufacturing capacity expanded. Debt rose to $42.5 billion against $26.5 billion of equity; the extract did not include the liquidity discussion.",
+  "risks": [
+    "Reliance on Mounjaro and Zepbound means competition, pricing or demand changes in incretin drugs would hit results hard.",
+    "Preliminary pricing agreements with the U.S. government lower some prices, and the added access may not offset the concessions.",
+    "Medicare price setting applies to Jardiance from 2026 and to Trulicity and Verzenio from 2028.",
+    "Counterfeit and mass-compounded versions of its incretin medicines remain a safety and commercial problem."
+  ],
+  "view": "The filing shows exceptionally fast growth, which a valuation model can easily understate, so the Overvalued rating (price $1,349.81, fair value $1,029.93) depends heavily on how long that growth lasts. A P/E of 43.7 and the product concentration and pricing pressure in the filing still leave little room for a slowdown."
+}

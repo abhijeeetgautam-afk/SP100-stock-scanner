@@ -1,0 +1,13 @@
+{
+  "filed": "2026-11-05",
+  "source": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+  "business": "Visa runs a global payment network and earns service, data processing and cross-border transaction fees, plus value-added services, net of incentives paid to clients. It does not issue cards or lend.",
+  "financials": "Fiscal 2026 net revenue grew 15% to $45.9 billion and net income grew 17% to $23.5 billion, with operating margin near 61%. Value-added services revenue rose 31% to $14.2 billion, helped partly by World Cup and Olympics related marketing work, and client incentives rose 16% to $18.3 billion. Operating cash flow was $23.7 billion against $1.7 billion of capital spending, and $20.5 billion went to buybacks. Debt fell to $22.1 billion against $36.1 billion of equity, and results include a $1.8 billion litigation provision.",
+  "risks": [
+    "Interchange and routing regulation, including US debit rules, the proposed Credit Card Competition Act and state laws, could weaken network economics.",
+    "Interchange litigation remains large, with about $15.9 billion of interchange at issue in unresolved US covered claims and $1.6 billion of added accruals in fiscal 2026.",
+    "Governments favoring domestic payment systems limit access, including in China where domestic clearing still needs further approval.",
+    "Rising client incentives can absorb a growing share of gross revenue."
+  ],
+  "view": "About 36 times earnings and 39 times free cash flow leave little room for error, which supports caution on price. The filing also shows strong, broad growth and very high margins, so the model may be understating durability with its $369 fair value; some fiscal 2026 growth came from event-related work and currency (about one point) that may not repeat."
+}

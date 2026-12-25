@@ -1,0 +1,13 @@
+{
+  "filed": "2026-08-07",
+  "source": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+  "business": "Lam Research sells deposition, etch and clean equipment used to make semiconductors, plus spares, upgrades and service for its installed base. In fiscal 2026, systems were $14.9 billion of revenue and customer support and other $8.3 billion.",
+  "financials": "Revenue rose 26.0% to $23.2 billion in fiscal 2026 after falling to $14.9 billion in fiscal 2024, and net income rose 35.6% to $7.3 billion. Gross margin improved to 50.5% from 48.7%, mainly from customer mix. Operating cash flow slipped to $5.9 billion from $6.2 billion despite higher profit, while capital spending rose to $966 million. It spent $3.85 billion on stock purchases and $1.27 billion on dividends, and ended with about $5.6 billion of cash and restricted cash against $3.7 billion of debt.",
+  "risks": [
+    "China was 34% of fiscal 2026 revenue, and trade restrictions and tariffs could reduce sales and margins.",
+    "Demand depends on chipmakers' capital spending, which can be volatile, as the fiscal 2024 revenue decline shows.",
+    "Rapid technology change, including AI-driven methods, could weaken demand for its products or make them obsolete.",
+    "Competitors, including government-backed firms and affiliates of its own customers, could undercut prices or take share."
+  ],
+  "view": "A P/E of 26.6 on earnings after a strong upswing in a cyclical industry supports caution and the Overvalued rating (price $179.05, fair value $134.57). The low confidence is appropriate, since the model could be too low if AI-related equipment spending keeps growing and too high if the cycle turns."
+}

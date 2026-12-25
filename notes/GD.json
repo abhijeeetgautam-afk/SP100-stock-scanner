@@ -1,0 +1,13 @@
+{
+  "filed": "2026-01-30",
+  "source": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000006/gd-20251231.htm",
+  "business": "General Dynamics builds and services Gulfstream business jets, builds U.S. Navy submarines and ships, makes combat vehicles and munitions, and provides government technology services.",
+  "financials": "Revenue grew 10.1% to $52.6 billion in 2025 and operating earnings 11.7% to $5.4 billion, with a 10.2% margin and net income of $4.2 billion. Operating cash flow of $5.1 billion less $1.2 billion of capital spending left about $4.0 billion, while trailing free cash flow is higher at $5.8 billion. Debt has fallen to $8.0 billion from $11.5 billion in 2021, against $25.6 billion of equity. Backlog rose 30% to $118 billion.",
+  "risks": [
+    "About 70% of revenue comes from the U.S. government, so budget delays, shutdowns or changed priorities can hit programs.",
+    "Submarine and ship work is constrained by a pressured shipbuilding supply chain and skilled labor needs.",
+    "Gulfstream demand depends on the economy and credit, and supply delays include an Israel-based mid-cabin airframe supplier affected by conflict.",
+    "Contract profits rely on cost and schedule estimates that can prove wrong."
+  ],
+  "view": "The filing supports the Undervalued direction through a sharply larger backlog, broad growth and lower debt. Low confidence is sensible because margins are thin in shipbuilding, business jets are cyclical, and trailing free cash flow well above the 2025 level may reflect timing."
+}

@@ -1,0 +1,13 @@
+{
+  "filed": "2026-08-17",
+  "source": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/sndk-20260703.htm",
+  "business": "Sandisk designs, manufactures and sells NAND flash storage, including solid-state drives, embedded products, cards and USB drives, for datacenter, edge device and consumer markets. It separated from Western Digital in February 2025 and has manufacturing joint ventures with Kioxia.",
+  "financials": "Fiscal 2026 revenue rose 175% to $20.2 billion, driven largely by higher prices, as total exabytes sold grew only by mid-teens percent. Gross margin jumped from 30.1% to 71.5%, and net income was $11.4 billion after a $1.6 billion loss that included a $1.8 billion goodwill impairment; fiscal 2026 also had an $808 million gain on equity securities. TTM revenue is $29.0 billion with net income of $19.4 billion. Operating cash flow was $11.7 billion against $177 million of capital spending, and the $2.0 billion term loan was fully repaid.",
+  "risks": [
+    "Current profits rely on favorable NAND pricing and AI data center spending, in an industry with volatile demand and falling average selling prices over time.",
+    "New multi-year supply agreements, expected to become the main way of doing business, carry execution, financial and market risks.",
+    "Sandisk depends on its Kioxia relationship and guarantees certain obligations of the Flash Ventures joint ventures.",
+    "Losing a key customer or further customer consolidation could hurt results."
+  ],
+  "view": "The filing shows exceptional current earnings and cash flow, but losses in the three prior fiscal years make it risky to value the business on what may be peak-cycle profits. The share price and share count reflect the 8-for-1 stock split of November 2026, which came after this 10-K, so per-share figures in the filing are not directly comparable. The Undervalued gap depends on current earnings lasting."
+}

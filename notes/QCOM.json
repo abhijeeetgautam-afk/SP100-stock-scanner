@@ -1,0 +1,13 @@
+{
+  "filed": "2026-11-04",
+  "source": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+  "business": "Qualcomm sells chips and software for handsets, cars, connected devices and, increasingly, data centers. It also earns royalties by licensing its wireless patent portfolio.",
+  "financials": "Fiscal 2026 revenue fell 3% to $43.1B: handset chip sales dropped to $24.1B from $27.8B, while automotive grew to $6.0B and IoT to $7.1B; licensing was about flat with a 72% pre-tax margin. Gross margin slipped to 53% from 55% and R&D rose to $10.2B, lowering operating profitability (trailing operating margin about 20%). Net income of $13.6B (2025: $5.5B) is distorted by a $5.7B tax benefit reversing a 2025 charge, plus investment gains. Operating cash flow fell to $11.1B with $2.5B capital spending; cash and securities fell to $7.7B after $7.8B of buybacks and $3.9B of dividends, against $15.1B of debt.",
+  "risks": [
+    "Apple is expected to mainly use its own modems going forward, which the company says will significantly hurt chip revenue and cash flow.",
+    "Memory supply constraints and price increases are expected to keep reducing demand from several handset makers.",
+    "Rising supplier costs and capacity limits are hurting margins, with price increases not expected to take full effect until the second half of fiscal 2027.",
+    "A significant share of business is concentrated in China and exposed to US-China trade and security tensions."
+  ],
+  "view": "The filing largely supports caution: handset sales are falling, margins are under pressure and the business is cyclical, which fits an Overvalued call. The model's Low confidence is warranted because automotive growth and the expected data center ramp from hyperscale custom chip deals may not be captured, and reported earnings are inflated by the tax reversal."
+}

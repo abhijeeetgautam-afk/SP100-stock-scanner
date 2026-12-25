@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-13",
+  "source": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+  "business": "JPMorgan Chase earns interest on loans, securities and trading positions funded largely by deposits, and fees from banking, investment banking, trading, payments and asset management. It operates consumer, commercial and investment banking, and asset and wealth management segments.",
+  "financials": "Net revenue rose 3% to $182.4 billion in 2025 while net income slipped 2% to $57.0 billion; 2024 had included a $7.9 billion Visa share gain, and Markets revenue grew 19% in 2025. The provision for credit losses rose 33% to $14.2 billion, including $2.2 billion tied to the Apple Card deal, and net charge-offs rose to $9.8 billion. Return on equity was 17%, the CET1 capital ratio fell to 14.6% from 15.7%, deposits were $2.56 trillion and loans $1.49 trillion. Operating cash flow was negative $147.8 billion, but bank cash flow is not a useful measure of earning power.",
+  "risks": [
+    "Credit losses could rise if borrowers or counterparties weaken, with charge-offs and nonperforming assets already higher in 2025.",
+    "Market moves, interest rates and credit spreads can hurt trading, investment positions and earnings.",
+    "Capital rules can limit dividends, buybacks and business activity.",
+    "Cyber attacks or failures in its systems or vendors could disrupt operations and damage its reputation."
+  ],
+  "view": "The filing gives some support to a Medium-confidence Overvalued rating ($258.64 fair value against $311.50), since credit costs are rising and Markets strength may be cyclical. The model may still be off because revenue, debt and cash-flow measures suit banks poorly, and a 17% return on equity can justify a premium to book value."
+}

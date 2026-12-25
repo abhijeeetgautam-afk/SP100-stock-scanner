@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-25",
+  "source": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026011430/lin-20251231.htm",
+  "business": "Linde is the largest industrial gas company, selling gases such as oxygen, nitrogen and hydrogen through on-site plants, bulk deliveries and cylinders, and also building gas and process plants. On-site supply contracts typically run 10-20 years with minimum purchase requirements and price escalation.",
+  "financials": "Sales rose 3% to $34.0 billion in 2025, from 2% higher prices and 1% from acquisitions with flat volumes, and net income rose to $6.9 billion from $6.6 billion. Reported operating margin was 26.3% (29.8% adjusted). Operating cash flow was $10.4 billion against $5.3 billion of capital spending. Net share purchases of $4.6 billion and dividends of $2.8 billion exceeded the cash left after capital spending, and year-end debt rose to $27.0 billion from $21.6 billion.",
+  "risks": [
+    "Downturns in cyclical customer industries such as chemicals, energy, metals and mining could cut volumes and plant utilization.",
+    "Energy is the largest production and distribution cost, and contract pass-through clauses may not recover all increases.",
+    "Heavy international exposure means currency swings, trade conflicts and political instability can affect results.",
+    "About $28 billion of goodwill, largely from the 2018 merger, could be impaired."
+  ],
+  "view": "A P/E of 33.5 and price-to-free-cash-flow of 46.3 look demanding against flat volumes and almost no three-year revenue growth, which supports the Overvalued rating. The model's low confidence is reasonable: long-term contracts give unusual stability, and merger-related accounting holds reported 2025 earnings ($6.9 billion) below adjusted earnings ($7.8 billion), so fair value may be too low."
+}

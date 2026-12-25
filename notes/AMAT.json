@@ -1,0 +1,13 @@
+{
+  "filed": "2026-12-11",
+  "source": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+  "business": "Applied Materials sells the equipment chipmakers use to manufacture semiconductors, plus services, spare parts and factory software for its installed base. Equipment was 76% of fiscal 2026 revenue and services 20%.",
+  "financials": "Fiscal 2026 revenue rose 21% to $34.4 billion, gross margin improved to 50.0% and operating margin to 32.2% from 29.2%, despite a $253 million export controls settlement. Net income rose to $10.1 billion, helped by a tax rate of 12.6% versus 24.5% in a prior year that carried tax charges. Free cash flow was about $6.2 billion, below net income, with capital spending up to $2.7 billion. Debt was $7.7 billion against $26.1 billion of equity, and backlog was $25.8 billion.",
+  "risks": [
+    "Chip equipment spending is cyclical, and a slowdown in AI demand or customer fab expansion could cut orders sharply.",
+    "US export rules have limited sales to China, which was still 27% of revenue, and further restrictions or retaliation are possible.",
+    "About 88% of revenue comes from outside the United States, with China, Taiwan and Korea especially important.",
+    "Heavy research and infrastructure investment may not produce products that customers adopt at key technology transitions."
+  ],
+  "view": "The filing shows a strong AI-driven upswing with a sizeable backlog, but this is a cyclical industry and current margins may not be a normal base. That, plus weaker cash conversion (about 38 times free cash flow) and a tax rate well below the prior year, gives some support to the Overvalued rating. The model could prove too low if the higher DRAM and leading-edge spending persists."
+}

@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-25",
+  "source": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+  "business": "Bank of America earns net interest income from loans, securities and deposits, and fees from wealth and asset management, investment banking, cards, account services and trading. It operates through Consumer Banking, Wealth Management, Global Banking and Global Markets.",
+  "financials": "Revenue rose to $113.1B in 2025 from $105.9B, with net interest income up $4.0B to $60.1B, and net income rose to $30.5B from $27.0B (diluted EPS $3.81 vs $3.19). The efficiency ratio improved to 61.7% from 63.1%, provision for credit losses was slightly lower at $5.7B, and return on tangible common equity was 14.2%. Loans grew 8% to $1.19T, deposits 3% to $2.02T and long-term debt 12% to $317.8B. Prior periods were revised for a tax-credit investment accounting change, and a lower FDIC special assessment accrual helped expenses; the extract did not cover capital ratios.",
+  "risks": [
+    "Lower interest rates would typically reduce net interest income, and a flat or inverted yield curve adds pressure.",
+    "Market downturns or volatility could hurt trading, investment banking and asset-based fees.",
+    "Tariffs, U.S.-China tensions and concerns over U.S. federal debt could disrupt markets and raise credit losses.",
+    "Online-only banks and nonbank firms, including those using digital assets, are increasing competition."
+  ],
+  "view": "The filing fits a Fairly valued call: returns are improving and the stock trades at about 1.15 times book and 11 times trailing earnings. Low confidence is reasonable because bank earnings are cyclical and rate-sensitive, and cash flow measures are not meaningful for a bank."
+}

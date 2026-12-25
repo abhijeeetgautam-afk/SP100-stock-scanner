@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-25",
+  "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+  "business": "Nvidia sells data center scale AI computing systems, including GPUs, CPUs, networking and supporting software, mostly to cloud providers, AI model makers and enterprises. It also serves gaming, professional visualization and automotive markets.",
+  "financials": "Revenue rose 65% to $215.9 billion in fiscal 2026 (January 2026) and net income rose 65% to $120.1 billion, although gross margin slipped from 75.0% to 71.1%, partly due to a $4.5 billion China-related H20 charge. Trailing figures to October 2026 are much higher, at $361.8 billion of revenue, $226.3 billion of net income and a 66% operating margin. Fiscal 2026 operating cash flow was $102.7 billion with $6.0 billion of capital spending, and debt of $8.5 billion is small next to $157.3 billion of equity. The company also invested $17.5 billion in private companies and funds and gave $3.5 billion of land, power and shell guarantees, and other income rose to 4.2% of revenue from 0.8%.",
+  "risks": [
+    "U.S. export controls have sharply limited China sales, and it is uncertain whether newly licensed H200 shipments will be allowed into China.",
+    "Long lead times and non-cancellable supply commitments could leave large excess inventory if AI demand slows.",
+    "Customer deployments depend on access to data centers, energy and financing, which may be hard to obtain for smaller players.",
+    "Some investees buy its products and some partners rely on its guarantees, so trouble at them could hurt both demand and investment values."
+  ],
+  "view": "The filing shows exceptional growth and cash generation, which supports a positive reading, but the model's Low confidence is appropriate for a cyclical chip business at peak-like margins. The fair value is exactly twice the price, which suggests a model cap rather than a precise estimate. Trailing net margin (62.5%) is close to operating margin and free cash flow ($148.7 billion) is well below net income, so earnings may include non-operating gains that make the P/E look cheaper than it is."
+}

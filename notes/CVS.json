@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-10",
+  "source": "https://www.sec.gov/Archives/edgar/data/64803/000006480326000010/cvs-20251231.htm",
+  "business": "CVS Health earns insurance premiums through Aetna, fees and drug sales through its Caremark pharmacy benefit manager and care clinics, and prescription and retail sales at about 9,000 stores.",
+  "financials": "2025 revenue rose 7.8% to $402.1 billion, but operating income fell 45% to $4.7 billion after a $5.7 billion goodwill impairment in Health Care Delivery and $1.2 billion of legacy litigation charges, leaving net income of $1.8 billion. Adjusted operating income rose to $14.4 billion from $12.0 billion as Health Care Benefits recovered, though it remained below 2023's $17.5 billion. Operating cash flow was $10.6 billion, capital spending $2.8 billion and debt $64.6 billion, with $3.1 billion of interest expense. Trailing net income to September 2026 is $11.0 billion, on a thin operating margin of about 3.6%.",
+  "risks": [
+    "Medical costs could exceed what was priced into premiums, and management expects elevated utilization to persist in 2026.",
+    "Federal and state PBM legislation and pricing pressure from clients and drug makers could reduce Caremark's economics.",
+    "Heavy reliance on government programs such as Medicare and Medicaid exposes results to funding and payment changes.",
+    "Litigation, government audits and possible further goodwill impairments could bring large charges."
+  ],
+  "view": "The filing supports the idea that 2025 earnings understate normal profit because of large one-off charges, so some undervaluation is plausible. A $195 fair value against an $80 price looks too high for a low-margin, heavily regulated company with recurring charges and volatile insurance results, matching the model's low confidence."
+}

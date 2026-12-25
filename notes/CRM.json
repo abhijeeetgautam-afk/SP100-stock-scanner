@@ -1,0 +1,13 @@
+{
+  "filed": "2026-03-02",
+  "source": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm",
+  "business": "Salesforce sells cloud software for sales, service, marketing, commerce, data and collaboration, including AI agents. About 95% of revenue comes from subscriptions and support.",
+  "financials": "Fiscal 2026 revenue rose 10% to $41.5 billion and operating income to $8.3 billion, about a 20% margin; remaining performance obligation grew 14% to $72.4 billion, helped partly by currency and acquisitions. Operating cash flow rose 15% to $15.0 billion, and the company spent $12.7 billion on buybacks and about $9.6 billion on Informatica, ending with $9.6 billion of cash and securities and $14.4 billion of debt. The model notes that trailing profit includes large one-off or non-operating gains. Trailing debt-to-equity of 0.96 is far above the year-end level of about 0.24, reflecting borrowing after this 10-K that the extract does not cover.",
+  "risks": [
+    "Customers may not renew or upgrade, with attrition about 8% excluding Slack self-service and recent acquisitions.",
+    "Intense competition and fast-moving AI technology could weaken demand if Salesforce fails to keep pace.",
+    "A security breach or outage, including at third-party cloud and data center providers, could damage customer trust.",
+    "Acquisitions such as Informatica may not deliver the expected benefits and add integration complexity."
+  ],
+  "view": "Strong cash flow and contracted revenue support some undervaluation, but a fair value of $329, more than double the $157 price, looks aggressive for roughly 10% growth that includes acquisitions. The apparent jump in leverage and AI-related competitive uncertainty are places the model may be wrong, consistent with its low confidence."
+}

@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-03",
+  "source": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm",
+  "business": "3M makes and sells a wide range of industrial, safety, electronics, transportation and consumer products, such as adhesives, abrasives, protective equipment and Post-it and Scotch brands. It reports three segments: Safety and Industrial, Transportation and Electronics, and Consumer.",
+  "financials": "2025 sales rose 1.5% to $24.95 billion (0.9% organic), with Safety and Industrial up and Transportation and Electronics down. GAAP operating margin fell to 18.6% from 19.6% while the adjusted margin rose to 23.4% from 21.4%, and GAAP diluted EPS of $6.00 was well below adjusted EPS of $8.06. Net income fell to $3.25 billion, and operating cash flow of $2.31 billion was far below the $6.68 billion of 2023. Debt was $12.60 billion against only $4.70 billion of equity, so return on equity and price-to-book look inflated.",
+  "risks": [
+    "Liabilities and remediation costs tied to PFAS chemicals remain significant even after 3M stopped making them at the end of 2025.",
+    "Other major litigation, including respirator mask and asbestos claims, continues to create special charges.",
+    "About 56% of revenue comes from outside the United States, leaving results exposed to tariffs, trade restrictions and currency swings.",
+    "Replacing PFAS-containing materials in its supply chain may be costly or not fully achievable."
+  ],
+  "view": "The filing broadly supports caution, with little sales growth, weak recent cash flow, thin equity and continuing legal obligations against a trailing price-to-free-cash-flow of about 36.5. However, special items depress GAAP results and the Solventum spin-off distorts multi-year comparisons, so the model may understate underlying earning power; its Low confidence is appropriate."
+}

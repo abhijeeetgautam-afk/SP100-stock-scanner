@@ -1,0 +1,13 @@
+{
+  "filed": "2026-01-29",
+  "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+  "business": "Meta earns substantially all its revenue by selling advertising on Facebook and Instagram, part of a family of apps that also includes WhatsApp, Messenger and Threads. Its Reality Labs unit sells VR headsets and AI glasses and runs at a large loss.",
+  "financials": "2025 revenue rose 22% to $200.97 billion, with ad impressions up 12% and price per ad up 9%, and operating income rose 20% to $83.28 billion (41% margin, down from 42%). Net income slipped to $60.46 billion from $62.36 billion because of a tax valuation allowance charge; the company says the 30% tax rate would have been 13% without it. Operating cash flow was $115.8 billion, but capital spending jumped to $69.7 billion from $37.3 billion. Long-term debt doubled to $58.74 billion, against $81.59 billion of cash and securities, and Reality Labs lost $19.19 billion.",
+  "risks": [
+    "Revenue depends on user engagement and advertiser spending on Facebook and Instagram, where competitors such as TikTok have taken some attention.",
+    "Privacy laws and changes by Apple and Google limit the data used to target and measure ads, especially in Europe.",
+    "AI infrastructure spending is expected to rise significantly, with returns not yet established.",
+    "Reality Labs losses are expected to stay near the 2025 level in 2026, and its payoff may be a decade away."
+  ],
+  "view": "The filing challenges the Overvalued rating on operating strength, given 22% revenue growth and high margins, and one-off tax effects distort the 2025 profit. It supports caution on cash flow: trailing free cash flow is only $28.65 billion (price about 66 times that), so the model's result probably depends heavily on whether the current spending is temporary; confidence is rightly Low."
+}

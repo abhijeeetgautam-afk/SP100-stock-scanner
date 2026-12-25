@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-06",
+  "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+  "business": "Amazon earns money from online and physical retail, fees from third-party sellers, advertising, subscriptions such as Prime, and cloud computing through AWS. AWS was 18% of 2025 sales but more than half of operating income.",
+  "financials": "Sales rose 12% in 2025 to $716.9B (AWS up 20% to $128.7B) and operating income rose to $80.0B from $68.6B, even after a $2.5B FTC settlement charge and $2.7B of estimated severance. Net income of $77.7B was lifted by $15.2B of other income, mainly an upward valuation of the Anthropic stake. Operating cash flow grew to $139.5B, but capital spending reached $131.8B gross ($128.3B cash capex) and trailing free cash flow is now negative $46.9B. Cash and marketable securities were $123.0B, long-term debt $65.6B and long-term lease liabilities $87.3B.",
+  "risks": [
+    "Very large and rising spending on AI and cloud infrastructure may not earn an adequate return, and failed investments could be written down.",
+    "Retail, cloud, advertising and devices all face intense competition that could force lower prices or more spending.",
+    "China and India restrict foreign ownership in key areas, and regulators could challenge the structures Amazon uses there.",
+    "Tariff and trade shifts and tight supply of items such as memory chips could affect costs and demand."
+  ],
+  "view": "The filing supports strong operating momentum, especially in AWS and advertising, consistent with a Fairly valued call with modest room to the $302 fair value. Low confidence is sensible: trailing net income of $134.8B includes large non-operating gains (the model rightly bases P/E on operating earnings) and the capex surge makes free cash flow a poor guide for now."
+}

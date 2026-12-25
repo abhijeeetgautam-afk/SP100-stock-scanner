@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-25",
+  "source": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000091/gs-20251231.htm",
+  "business": "Goldman Sachs earns investment banking fees, trading and financing revenue from institutional clients, and management, incentive and lending income from asset and wealth management. A small Platform Solutions segment, mostly the Apple Card program, is being wound down or moved elsewhere.",
+  "financials": "Net revenue was $59.3 billion in 2021, fell to about $46 billion in 2023 and recovered to $58.3 billion in 2025, up 9%. Net earnings were $17.18 billion in 2025 against $14.28 billion in 2024, with return on equity up to 15.0% from 12.7% and an efficiency ratio of 64.4%. A $1.11 billion net credit-loss benefit reflected an Apple Card reserve release, largely offset within results by $2.26 billion of related revenue markdowns and termination costs. The firm returned $16.78 billion to common shareholders and reported a 14.3% standardized CET1 capital ratio; negative operating cash flow is not a useful gauge for a trading bank.",
+  "risks": [
+    "Earnings depend heavily on market levels, volatility and client deal activity, which can turn suddenly.",
+    "Liquidity relies on access to debt markets and credit ratings, and the parent company depends on payments from regulated subsidiaries.",
+    "Large concentrated market-making, underwriting and lending exposures could produce significant losses.",
+    "Regulatory scrutiny and legal liability have had material financial effects in the past."
+  ],
+  "view": "The filing gives fair support to the Overvalued rating: results are strong but cyclical, and net income fell from $21.2 billion in 2021 to $7.9 billion in 2023. The trailing figures (17% return on equity, price 2.24 times book) look like a favorable part of the cycle, so the low 11.6 P/E may flatter the valuation. The model could be too cautious if deal and trading activity stays high."
+}

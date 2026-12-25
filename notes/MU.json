@@ -1,0 +1,13 @@
+{
+  "filed": "2026-10-09",
+  "source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+  "business": "Micron designs and manufactures memory and storage chips (DRAM, high-bandwidth memory, NAND and NOR) sold to data center, PC, mobile, automotive and industrial customers.",
+  "financials": "Fiscal 2026 revenue rose 256% to $133.19 billion, mainly because average selling prices rose about 180% for DRAM and 200% for NAND, while bit shipments grew only in the mid-20% range. Gross margin reached 81% (40% in 2025, 22% in 2024) and net income $84.97 billion, compared with a $5.83 billion loss in 2023. Operating cash flow was $89.68 billion and capital spending $30.71 billion, with about $25 billion expected in the first half of fiscal 2027 alone and more in the second half. Cash and investments were $73.45 billion against $5.18 billion of debt, helped partly by $12.75 billion of customer deposits that are largely repayable in 2029-2031.",
+  "risks": [
+    "Memory prices are very volatile, with annual changes over five years ranging from about a 200% increase to a 50% decrease.",
+    "High fixed costs and heavy expansion could crush margins if industry supply overtakes demand.",
+    "Customers have at times overstated demand, which makes capacity planning and allocation harder.",
+    "Tariffs, trade restrictions and conditions or clawbacks on government incentives could affect operations and costs."
+  ],
+  "view": "The filing supports strong current profitability, and take-or-pay customer agreements may make earnings more durable than in past cycles. But a fair value of $1,843.71 against a $760.19 price, with High confidence, looks likely overstated: it appears to lean on price-driven peak margins (trailing operating margin about 80%) in a highly cyclical business, so the confidence in particular seems wrong."
+}

@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-13",
+  "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm",
+  "business": "Uber runs apps that match consumers with drivers, couriers and merchants for rides and deliveries, earning mainly fees from drivers and merchants. It also runs a freight marketplace linking shippers with carriers.",
+  "financials": "Revenue rose 18% in 2025 to $52.0 billion and operating income nearly doubled from $2.8 billion to $5.6 billion. Net income of about $10.1 billion included a $5.0 billion tax benefit from releasing a Netherlands valuation allowance, so it overstates recurring profit. Operating cash flow grew from $7.1 billion to $10.1 billion and company-defined free cash flow was $9.8 billion. The company ended 2025 with $7.6 billion of unrestricted cash and short-term investments against about $10.5 billion of debt. Trailing net income of $3.5 billion is far below the 2025 figure, and the extract does not explain the 2026 change.",
+  "risks": [
+    "Courts or lawmakers could require drivers to be treated as employees, sharply raising costs; more than 150,000 US drivers have filed or signaled arbitration claims, a majority of them settled.",
+    "Uber could fall behind competitors in offering autonomous vehicles at scale.",
+    "Low switching costs and well-funded rivals may force lower fares or fees and higher driver incentives and discounts.",
+    "Large equity stakes such as Aurora, Didi and Lucid can swing reported earnings with their market values."
+  ],
+  "view": "Strong growth, rising operating margin and large free cash flow support some undervaluation on a cash basis (about 12 times trailing free cash flow). The size of the gap to the $109.58 fair value is much less secure: trailing P/E is about 36, 2025 earnings were flattered by the tax release, and driver classification is a material unmodeled risk, consistent with the model's Low confidence."
+}

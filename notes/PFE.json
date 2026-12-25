@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-26",
+  "source": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm",
+  "business": "Pfizer discovers, makes and sells prescription medicines and vaccines worldwide, with products such as Eliquis, the Prevnar and Vyndaqel families, Comirnaty and Ibrance. It also has a small contract manufacturing business.",
+  "financials": "2025 revenue was $62.6B, down 2% from 2024 and far below $101.2B in 2022, as Paxlovid fell 59% and Comirnaty also declined, while Vyndaqel grew 17%. Net income to common holders was $7.8B (2024: $8.0B) despite lower cost of sales and operating spending, because of higher impairments, a $1.35B in-licensing charge, equity securities losses and legal costs; a tax benefit of $266M helped. Operating cash flow fell 8% to $11.7B against $2.6B of capital spending, and debt was $64.8B versus $35.8B in 2022. Trailing net income to September 2026 is much lower at $4.0B (trailing free cash flow $11.8B), and the extract does not explain that drop.",
+  "risks": [
+    "Patent and exclusivity expiries from 2026 through 2030 are expected to cut revenue significantly, with the pace accelerating over the next few years.",
+    "Revenue is concentrated: 12 products with over $1B in sales made up 65% of 2025 revenue, and Eliquis alone was 13%.",
+    "Pricing pressure from pharmacy benefit managers, the Inflation Reduction Act and voluntary pricing agreements with the US administration may lower net prices.",
+    "Vaccine and COVID product sales are exposed to narrower recommendations, lower vaccination and infection rates, and heavier discounting."
+  ],
+  "view": "The filing broadly supports a Fairly valued, Low confidence call: cash flow and cost savings are real, but the expected loss of exclusivity makes current earnings and cash flow a poor guide to later years. A model leaning on recent cash flow could overstate value, while the trailing P/E of about 38 is distorted by depressed earnings that likely include charges."
+}

@@ -1,0 +1,13 @@
+{
+  "filed": "2026-03-02",
+  "source": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+  "business": "Berkshire is a holding company that earns from insurance underwriting and investing, the BNSF railroad, utilities and energy, and many manufacturing, service and retail businesses, plus gains on a large investment portfolio.",
+  "financials": "Revenue was flat at $371.4 billion in 2025, while net income fell to $67.0 billion from $89.0 billion, driven largely by smaller investment gains ($30.7 billion) and $8.3 billion of write-downs on Kraft Heinz and Occidental. Underwriting earnings slipped to $7.3 billion from $9.0 billion and insurance investment income to $12.5 billion from $13.7 billion, while BNSF, energy and the manufacturing and retail group all grew. Operating cash flow was $46.0 billion against $20.9 billion of capital spending, and equity was $717 billion. The extract did not cover cash holdings or debt.",
+  "risks": [
+    "Equity investments are concentrated in a few issuers, so price drops can sharply cut earnings, equity and insurer capital.",
+    "Gregory Abel took over as CEO in January 2026 and now holds major capital allocation and investment decisions.",
+    "Insurance results may weaken from competition, rising claim costs such as injury claim severity, and catastrophes.",
+    "The utility business carries wildfire loss exposure at PacifiCorp."
+  ],
+  "view": "The filing is consistent with a Fairly valued rating, with price to book near 1.65 and return on equity near 10%. The P/E of about 16 is unreliable because net income includes large, volatile investment gains, and price to free cash flow is a poor guide for an insurer and conglomerate. Recent underwriting results were described as exceptional and may not persist."
+}

@@ -1,0 +1,13 @@
+{
+  "filed": "2026-09-10",
+  "source": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/panw-20260731.htm",
+  "business": "Palo Alto Networks sells cybersecurity platforms covering network, AI, cloud, security operations and identity. About 80% of fiscal 2026 revenue was subscription and support, with the rest from hardware and software products.",
+  "financials": "Revenue rose 25% to $11.5 billion in fiscal 2026, helped by the CyberArk and Chronosphere acquisitions, but operating income fell to $695 million (6.1% margin from 13.5%) and net income to $307 million. Gross margin dropped to 70.4% from 73.4% on acquisition amortization, cloud hosting and hardware supply costs, and stock-based compensation was $1.8 billion. Operating cash flow was $4.6 billion against $440 million of capex. Cash and investments were $7.9 billion, debt $1.8 billion and purchase commitments $8.3 billion, while equity jumped to $27.5 billion from $7.8 billion.",
+  "risks": [
+    "The much larger CyberArk-inclusive business carries integration and competition risk, and expected benefits may not arrive.",
+    "Cloud providers and AI companies increasingly build in security features that compete directly.",
+    "Reliance on manufacturing partners and limited suppliers exposes hardware to delays, shortages and price swings.",
+    "Operations and employees in Israel are exposed to regional conflict and disruption."
+  ],
+  "view": "The filing supports caution: at $501 the trailing multiples are extreme (about 923 times earnings and 98 times free cash flow) against a $180 model fair value. The model may understate value because acquisition amortization and costs depress current earnings and acquired revenue is only partly in the history, but the gap still requires very strong growth, and free cash flow benefits from heavy stock compensation."
+}

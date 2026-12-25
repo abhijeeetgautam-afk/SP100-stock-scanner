@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-04",
+  "source": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+  "business": "AMD designs processors, AI accelerators, graphics and adaptive chips for data centers, PCs, game consoles and embedded systems, with manufacturing done by third parties. In 2025 Data Center revenue was $16.6 billion, Client and Gaming $14.6 billion and Embedded $3.5 billion.",
+  "financials": "2025 revenue rose 34% to $34.6 billion and gross margin edged up to 50% despite about $440 million of net charges tied to China export controls on MI308 chips. Net income rose to $4.3 billion from $1.6 billion and operating cash flow to $7.7 billion. Cash and short-term investments were $10.6 billion against $3.3 billion of principal debt at year end. Trailing figures to September 2026 show revenue of $45.4 billion, net income of $7.6 billion and a 17.7% operating margin.",
+  "risks": [
+    "Nvidia and Intel have strong market positions, their 2025 partnership could add pricing pressure, and some customers are developing their own AI chips.",
+    "The semiconductor industry is highly cyclical and has had severe downturns.",
+    "Export controls can block sales to China and caused inventory charges in 2025.",
+    "The OpenAI agreement includes a warrant for up to 160 million AMD shares at $0.01, which could dilute holders if vesting conditions are met."
+  ],
+  "view": "At about 105 times earnings and 113 times free cash flow, the price depends on very large future AI growth, which supports the direction of the Overvalued rating. The fair value of $187 is likely built on history that understates current momentum, including 34% growth in 2025 and a 6 gigawatt OpenAI deployment agreement, so the size of the gap is less certain. The extract does not quantify revenue from that agreement, and it carries customer and execution risk."
+}

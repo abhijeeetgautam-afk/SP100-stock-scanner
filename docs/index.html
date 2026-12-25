@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>S&amp;P 100 Stock Scanner</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>S&amp;P 100 Stock Scanner</h1>
+    <p class="muted">Valuation estimates from SEC filings and market prices. <span id="updated"></span></p>
+    <p class="disclaimer">Model output for research and education. It is not investment advice, and estimates can be badly wrong.</p>
+  </header>
+
+  <main>
+    <section id="summary" class="summary" aria-label="Filter by rating"></section>
+
+    <section class="controls">
+      <input id="search" type="search" placeholder="Search ticker or company" aria-label="Search ticker or company">
+      <select id="sector" aria-label="Sector"><option value="">All sectors</option></select>
+      <select id="confidence" aria-label="Confidence">
+        <option value="">Any confidence</option>
+        <option>High</option>
+        <option>Medium</option>
+        <option>Low</option>
+      </select>
+      <span id="count" class="muted"></span>
+    </section>
+
+    <div class="table-wrap">
+      <table id="stocks">
+        <thead>
+          <tr>
+            <th data-key="ticker">Ticker</th>
+            <th data-key="name">Company</th>
+            <th data-key="rating">Rating</th>
+            <th data-key="confidence">Confidence</th>
+            <th data-key="price" class="num">Price</th>
+            <th data-key="fair_value" class="num">Fair value</th>
+            <th data-key="gap" class="num" title="Price relative to estimated fair value">Premium</th>
+            <th data-key="pe" class="num">P/E</th>
+            <th data-key="market_cap" class="num">Market cap</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <details class="method">
+      <summary>How ratings are calculated</summary>
+      <p>Fair value blends up to three views: the company's own median multiples over five fiscal years (40%),
+        the median multiples of similar S&amp;P 100 companies (30%), and an intrinsic estimate (30%) from a
+        discounted cash flow, or from return on equity for banks and Berkshire. A view is left out when the data
+        does not support it.</p>
+      <p><strong>Overvalued</strong>: price more than 15% above fair value. <strong>Undervalued</strong>: more than
+        15% below. Otherwise <strong>Fairly valued</strong>. Confidence is lower when the views disagree or
+        earnings include one-off items.</p>
+      <p>Because the peer and history views are relative, the model cannot tell whether the whole market or a whole
+        industry is expensive. Cyclical companies often look cheap at peak earnings.</p>
+    </details>
+  </main>
+
+  <dialog id="detail" aria-label="Company detail">
+    <button id="close" type="button" aria-label="Close">×</button>
+    <div id="detail-body"></div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-11",
+  "source": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000013/ma-20251231.htm",
+  "business": "Mastercard runs a global payments network that authorizes, clears and settles transactions, and sells add-on services such as security, data insights and processing. It does not issue cards, lend money or earn interchange or cardholder interest.",
+  "financials": "Net revenue grew from $25.1 billion in 2023 to $32.8 billion in 2025 (up 16% in the last year), and net income rose 16% to $15.0 billion. Operating margin improved to 57.6% from 55.3%, partly because litigation and restructuring charges were smaller; adjusted margin moved from 58.4% to 59.2%, while the effective tax rate rose to 19.4% from 15.6%. Operating cash flow was $17.6 billion, and the company spent $11.7 billion on buybacks and $2.8 billion on dividends. It had $10.9 billion of cash and investments, an unused $8 billion credit line and $19.0 billion of debt, with $7.7 billion of equity.",
+  "risks": [
+    "Regulators and courts in several countries are pressing on interchange rates, network fees and no-surcharge rules.",
+    "Litigation provisions recur, including $504 million in 2025 tied to merchant, liability-shift and ATM claims.",
+    "Governments may favor domestic payment networks or require local switching and data storage, limiting access to some markets.",
+    "Mastercard guarantees many customer settlements, so a failure at a financial institution could cause losses."
+  ],
+  "view": "The filing supports a high-quality, fast-growing, cash-generative business, and a price of $685 close to the model's $706 fair value is consistent with Fairly valued. The multiples (about 35 times earnings) assume growth continues, so regulatory action is the main thing a numbers-based model may underweight; price-to-book and return on equity say little here because equity is so small."
+}

@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-25",
+  "source": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526071966/blk-20251231.htm",
+  "business": "BlackRock mainly earns fees as a percentage of assets under management ($14.0 trillion at end-2025) across iShares ETFs, index, active, private markets and cash products, plus performance fees. It also sells technology and data services such as Aladdin.",
+  "financials": "GAAP revenue rose to $24.2B in 2025 from $20.4B, but operating income fell to $7.0B from $7.6B (margin 29.1% vs 37.1%) and net income to $5.6B from $6.4B; on the company's adjusted basis, operating income rose to $9.6B and margin was broadly steady at 44.1%. GAAP operating cash flow of $3.9B was held down by consolidated investment products; excluding them it was $7.5B. Cash was $11.5B, total liquidity $16.9B, and $3.3B of dividends and distributions plus $2.0B of repurchases were paid. Acquisitions (GIP, Preqin, HPS) affect year-to-year comparisons.",
+  "risks": [
+    "Falling asset markets or currency and rate moves would shrink assets under management and therefore fees.",
+    "Clients and fund boards can terminate or renegotiate management contracts, and competition can compress fees.",
+    "Aladdin could lose ground to rival technology platforms or client in-house tools.",
+    "The large recent acquisitions have to be integrated successfully."
+  ],
+  "view": "The Overvalued, Low confidence call should be treated with care: the model's price-to-free-cash-flow uses GAAP cash flow depressed by consolidated investment products, and acquisition effects weigh on GAAP earnings. On the company's adjusted basis profitability is stronger than the GAAP figures suggest."
+}

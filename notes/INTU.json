@@ -1,0 +1,13 @@
+{
+  "filed": "2026-09-09",
+  "source": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm",
+  "business": "Intuit sells mostly online services: QuickBooks accounting, payroll, payments, lending and Mailchimp marketing for businesses, plus TurboTax, Credit Karma and professional tax software. Service revenue was 88% of the total in fiscal 2026.",
+  "financials": "Revenue grew steadily from $12.7 billion in fiscal 2022 to $21.4 billion in fiscal 2026, up 14% in the last year, with business solutions up 16% and consumer up 11%. Operating income rose 20% to $5.9 billion and net income 18% to $4.6 billion, including a $293 million restructuring charge. Operating cash flow rose 42% to $8.8 billion on only $175 million of capital spending, and debt of $7.7 billion is modest against $19.0 billion of equity. The extract does not explain why cash flow grew much faster than profit.",
+  "risks": [
+    "AI-enabled rivals, free or low-cost offerings and large platforms could reduce demand or pricing for Intuit's products.",
+    "Government-provided tax filing programs could take customers from TurboTax.",
+    "Tax and personal finance revenue depends on customers returning each year and seeing added value.",
+    "Tax revenue is concentrated from November through April, so a weak filing season would affect the full year."
+  ],
+  "view": "The filing supports the direction of the Undervalued rating, with double-digit growth, strong cash generation and a trailing P/E of about 16. However, a fair value of $694.19 against $284.41 looks aggressive and High confidence overstated, since it may lean on a jump in cash flow and past growth that AI competition could slow."
+}

@@ -1,0 +1,13 @@
+{
+  "filed": "2026-06-22",
+  "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+  "business": "Oracle sells cloud applications and cloud infrastructure, software licenses and support, hardware and consulting services. Cloud and software was 87% of fiscal 2026 revenue.",
+  "financials": "Revenue rose 17% to $67.4 billion in fiscal 2026, led by 77% growth in cloud infrastructure to $18.1 billion, and net income rose to $17.0 billion with a low 12.6% effective tax rate. Total operating margin held at 31%, but cloud and software segment margin fell to 59% from 63% as infrastructure costs rose. Operating cash flow of $32.0 billion (including $4.6 billion of customer prepayments) was far below $55.7 billion of capex, and trailing free cash flow is about -$43.2 billion. Funding included $42.7 billion of new senior notes and $5 billion of convertible preferred stock, leaving $129.5 billion of debt and $31.9 billion of cash and securities.",
+  "risks": [
+    "Failure to secure affordable data center capacity, or misjudging demand for it, could hurt profitability.",
+    "Large and growing debt, with heavy ongoing capex, raises financing and interest burden.",
+    "The at-the-market share program and mandatory convertible preferred stock will dilute common shareholders.",
+    "Losing one or more key customers could reduce revenue and profitability."
+  ],
+  "view": "Reported growth supports the Undervalued rating's earnings case, but negative and worsening free cash flow and rising debt strongly challenge the $174 fair value versus a $120 price. The value depends on the data center spending earning adequate returns, which a model based on past earnings cannot test, so Low confidence is appropriate."
+}

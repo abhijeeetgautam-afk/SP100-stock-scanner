@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-17",
+  "source": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm",
+  "business": "ConocoPhillips is an exploration and production company that earns money selling crude oil, natural gas, natural gas liquids, bitumen and LNG. The U.S. Lower 48 is its largest operation.",
+  "financials": "Revenue rose to $58.9B in 2025 from $54.7B as production grew 20% (2.5% adjusted for acquisitions and disposals, mainly Marathon Oil), but net income fell to $8.0B from $9.2B on lower crude prices and higher depreciation and operating costs. Results included $731M of disposal gains and restructuring severance. Operating cash flow was $19.8B, capital spending and investments $12.6B, and shareholder returns $9.0B, with $3.2B of asset sale proceeds also helping. Total debt was $23.4B (27% of capital) with cash of $6.5B.",
+  "risks": [
+    "The company is unhedged, so lower oil and gas prices directly cut cash flow and could reduce buybacks, dividends or asset values.",
+    "Production and value will decline if produced reserves are not replaced.",
+    "Reserve estimates are imprecise, and downward revisions could cause impairments.",
+    "Government limits on production or exports, or lack of pipeline and processing capacity, could restrict sales."
+  ],
+  "view": "The filing is consistent with a Fairly valued call given moderate debt and solid cash generation. High confidence looks generous for a commodity producer: trailing net income ($11.5B) is well above 2025 ($8.0B), and the valuation would shift materially if oil prices moved (WTI ranged from $55 to $80 in 2025)."
+}

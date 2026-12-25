@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-24",
+  "source": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000035/amt-20251231.htm",
+  "business": "American Tower is a REIT that leases space on cell towers and other communications sites, mainly to wireless carriers, under long-term leases with built-in rent increases, and also runs U.S. data centers. Property leasing was 97% of 2025 revenue.",
+  "financials": "Revenue rose 5% in 2025 to $10.6B, helped by data centers (up 14%), Africa and Asia-Pacific (up 18%) and services (up 75%), while U.S. and Canada was flat and Latin America fell 4%. Net income rose to $2.5B from $2.3B despite $809M of foreign currency losses, partly offset by $233M of equity securities gains. Operating cash flow was $5.5B and capital spending $1.7B. Total debt was about $37.4B against $3.7B of equity, with $11.1B of liquidity.",
+  "risks": [
+    "DISH (about 2% of property revenue) is in default on its agreement and disputes its obligations, with litigation pending.",
+    "AT&T Mexico (about $300M of 2025 tenant revenue) is in arbitration over lease payments, and more reserves are expected.",
+    "Revenue is concentrated in T-Mobile (18%), AT&T (17%), Verizon (14%) and Telefonica (10%).",
+    "Carrier consolidation, network sharing, satellite or other technology changes could reduce demand for tower space."
+  ],
+  "view": "Contracted escalators and steady cash flow give some support to the Undervalued call, but flat U.S. revenue, the DISH and AT&T Mexico disputes and high debt justify the Low confidence. Currency swings and investment gains move GAAP earnings, so P/FFO (about 17.7) is more useful than P/E, price-to-book or return on equity here."
+}

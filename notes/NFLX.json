@@ -1,0 +1,13 @@
+{
+  "filed": "2026-01-23",
+  "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+  "business": "Netflix earns mainly from monthly membership fees for streaming TV series, films, games and live programming worldwide, with advertising and consumer products as smaller sources.",
+  "financials": "2025 revenue rose 16% to $45.18 billion (17% at constant currency), operating margin widened to 29.5% from 26.7%, and net income rose 26% to $10.98 billion. Operating cash flow was $10.15 billion, up from $0.39 billion in 2021, with $0.69 billion of capital spending. Debt was $14.46 billion against $9.07 billion of cash and short-term investments. The filing describes a pending WBD transaction with $42.2 billion of bridge loan commitments as of January 2026, and 2025 costs included Brazil non-income tax assessments.",
+  "risks": [
+    "Content costs are largely fixed, so slower member growth or more cancellations would squeeze margins and cash flow.",
+    "Competition from other streamers, open video platforms, social media and piracy could weaken engagement and pricing.",
+    "Some countries are imposing investment obligations, levies and content quotas on streaming services.",
+    "The WBD transaction could require substantial new borrowing, changing the company's debt profile."
+  ],
+  "view": "The filing supports the Undervalued rating through growth, expanding margins and much stronger cash generation. Trailing net income of $14.77 billion is well above 2025's $10.98 billion for reasons the extract does not cover, possibly including one-offs, and the later status of the WBD transaction should be checked before relying on the Low-confidence fair value."
+}

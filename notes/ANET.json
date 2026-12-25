@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-17",
+  "source": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+  "business": "Arista sells Ethernet switching and routing gear with its own network software to cloud and AI giants, specialty AI providers and enterprises. In 2025 about 84% of revenue came from products and 16% from services, mainly support contracts.",
+  "financials": "Revenue rose from $2.95 billion in 2021 to $9.01 billion in 2025 (up 28.6% that year), and the trailing twelve months (TTM) reached $11.89 billion. Net income was $3.51 billion in 2025 and $4.75 billion TTM, with a TTM operating margin of about 44%. Gross margin held at 64.1% in 2025 after 61.9% in 2023, while the tax rate rose from 12.6% to 17.4%. Operating cash flow of $4.37 billion far exceeded capital spending of $120 million; the model records no debt, and the extract did not cover the balance sheet discussion.",
+  "risks": [
+    "Two end customers made up 26% and 16% of 2025 revenue, so changes in their spending plans could move results sharply.",
+    "Arista relies mainly on one merchant chip supplier, Broadcom, for its switching chips.",
+    "Tighter memory supply and tariffs are pressuring costs and could lower gross margin.",
+    "New AI products often come with customer trials and acceptance terms, which make deferred revenue and reported sales uneven and can lead to returns."
+  ],
+  "view": "The filing shows fast, profitable growth, but a P/E of about 63 leaves little room for a slowdown in a concentrated customer base, which supports the Overvalued rating. The exact gap to the $127 fair value is less certain than High confidence suggests, because a model based on history may understate AI networking growth. Management also cautions that near-term revenue may reflect previously committed plans rather than current demand."
+}

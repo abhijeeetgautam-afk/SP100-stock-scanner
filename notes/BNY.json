@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-25",
+  "source": "https://www.sec.gov/Archives/edgar/data/1390777/000139077726000033/bk-20251231.htm",
+  "business": "BNY earns fees for custody, asset servicing, clearing, collateral, payments, Pershing and investment and wealth management, with $59.3 trillion in assets under custody or administration. Fees were 72% of 2025 revenue, with net interest income the other main source.",
+  "financials": "Revenue rose 8% in 2025 to $20.1B, with net interest income up 15% to $4.9B and fee revenue up 6%, while expenses rose 3% to $13.1B. Net income was $5.6B ($5.3B to common shareholders) and diluted EPS rose to $7.40 from $5.80, helped by buybacks that cut shares outstanding to 688M from 718M. Return on common equity was 13.9% (26.1% on tangible common equity) and the CET1 capital ratio 11.9%. Results included disposal gains, severance and litigation reserves, and the extract did not cover debt or funding detail.",
+  "risks": [
+    "Fee revenue depends partly on market values and exchange rates, both of which helped 2025 and could reverse.",
+    "Deposit margin compression is already offsetting part of the gain in net interest income.",
+    "Investment management is weaker, with cumulative net outflows and management and performance fees down 2%.",
+    "Severance and litigation reserves can affect results; the extract did not include the risk factor section."
+  ],
+  "view": "The filing partly challenges the High confidence Overvalued call, since earnings, returns and capital all improved and trailing P/E is about 15.5. The price has risen well above the $116.09 year-end close to about 2.5 times book, so some caution is understandable, but a fair value near $98 may give too little weight to the higher level of profitability."
+}

@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-24",
+  "source": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm",
+  "business": "McDonald's is mainly a franchisor, collecting rent, royalties and fees from franchised restaurants, which were about 95% of its restaurants, and also earning sales from company-operated ones. It often owns or holds long-term leases on franchised sites.",
+  "financials": "Revenue rose 4% to $26.9 billion in 2025 and net income 4% to $8.6 billion, with operating margin at 46.1% and comparable sales up 3.1% after a 0.1% decline in 2024. Operating cash flow was $10.6 billion and free cash flow $7.2 billion, down 8% as capital spending rose. Debt was $41.5 billion, interest expense $1.6 billion and shareholders' equity negative. U.S. company-operated restaurant margin fell 14%, and 2025 included $229 million of mostly restructuring charges.",
+  "risks": [
+    "Health trends, dietary guidance and weight-loss drugs could change how often and what customers eat.",
+    "Intense competition from restaurants, convenience stores, coffee shops and others could reduce guest counts and share.",
+    "Investments in technology, digital and delivery may not pay off, and third-party delivery can be less profitable.",
+    "Cost inflation and weak sales have been squeezing margins at company-operated restaurants."
+  ],
+  "view": "Steady franchise income and modest growth fit the Fairly valued rating (price $287.03, fair value $283.08). Negative equity makes book-based measures meaningless, which may partly explain the model's low confidence, and the sizeable debt matters for any valuation."
+}

@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-06",
+  "source": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm",
+  "business": "Texas Instruments designs and manufactures analog and embedded processing chips and sells them to electronics makers, mainly for industrial, automotive, data center, personal electronics and communications uses.",
+  "financials": "Revenue rose 13% to $17.7 billion in 2025 after falling from $20.0 billion in 2022, and TTM revenue is $20.8 billion with a 40.8% operating margin. In 2025, operating margin was 34.1% and net income $5.0 billion, well below $8.7 billion in 2022. Operating cash flow was $7.2 billion, but $4.55 billion of capital spending left company-defined free cash flow of $2.9 billion, less than the $6.5 billion returned to shareholders. Debt was $14.0 billion with $4.9 billion of cash and short-term investments. Capital spending is expected to drop to $2 billion to $3 billion in 2026.",
+  "risks": [
+    "China exposure is large, with about 20% of 2025 revenue from China-headquartered end customers and about 50% from products shipped into China.",
+    "Owned factories carry high fixed costs, so lower demand and factory loading would cut margins.",
+    "Competition is rising, including from a Chinese domestic chip industry backed by policy and investment.",
+    "The planned Silicon Labs purchase, about $7.5 billion, will use cash and new debt and still needs approvals."
+  ],
+  "view": "A P/E near 38 and P/FCF near 37 support caution for a cyclical chipmaker. The model may be too low if it leans on downturn and heavy-investment years, since revenue is recovering and capital spending is stepping down, which should help free cash flow."
+}

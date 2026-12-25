@@ -1,0 +1,12 @@
+{
+  "filed": "2026-02-13",
+  "source": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000015/nee-20251231.htm",
+  "business": "NextEra earns regulated returns at Florida Power & Light, which serves over six million customer accounts, and develops and operates mostly contracted renewable, nuclear, gas, storage and transmission assets through NextEra Energy Resources (NEER). NEER also supplies and markets power and gas.",
+  "financials": "GAAP net income was $6.8 billion in 2025 versus $6.9 billion in 2024, as higher results at FPL ($5.0 billion) and NEER ($3.0 billion) were offset by a $1.15 billion Corporate and Other loss; results also include XPLR investment impairments, hedge marks and large clean-energy tax credits (effective tax rate about -18%). Operating cash flow was $12.5 billion, well below the $24.6 billion of capital spending and investments, so growth is funded largely with new debt. Debt rose to $95.0 billion from $82.1 billion, equity was $54.6 billion, and net available liquidity was about $18.7 billion. Trailing net income of $11.6 billion includes large one-off or non-operating gains according to the model's own warning.",
+  "risks": [
+    "Florida regulators can disallow costs or lower FPL's allowed return, and some intervenors have asked for reconsideration of the 2026-2029 rate order.",
+    "Changes to clean-energy tax credits, tariffs or federal permitting could weaken NEER's development pipeline.",
+    "The heavy build program relies on debt, equity and tax-equity funding, so credit ratings and capital-market access matter."
+  ],
+  "view": "The filing is reasonably consistent with Fairly valued at low confidence: FPL is growing steadily, but the $84 price is already about 10% above the $76 fair value and funding needs are large. Trailing GAAP earnings are a noisy guide here given one-offs and tax credits, and free cash flow is deeply negative because of the build-out."
+}

@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-05",
+  "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+  "business": "Alphabet earns most of its money from advertising on Google Search, YouTube and partner sites (more than 70% of 2025 revenue). The rest comes mainly from Google Cloud, subscriptions, app store fees and devices, with Waymo and other ventures grouped as Other Bets.",
+  "financials": "Revenue rose from $257.6 billion in 2021 to $402.8 billion in 2025, up 15% in the last year, with Cloud up 36% and operating margin steady at 32%. Net income grew 32% to $132.2 billion, helped by $29.8 billion of other income outside operations. Capital spending jumped to $91.4 billion from $52.5 billion (operating cash flow $164.7 billion) and debt rose to $48.5 billion, still small against $415.3 billion of equity. In the twelve months to September 2026, net income of $235.7 billion exceeds what a 33% operating margin would produce, while free cash flow is only $19.7 billion.",
+  "risks": [
+    "Advertising provides most revenue and is exposed to economic slowdowns, ad-blocking, privacy changes and AI reshaping how ads are delivered.",
+    "Very large and rising AI infrastructure spending, long leases and commitments may not earn an adequate return or could leave unused capacity.",
+    "The company has begun giving credit support such as guarantees to infrastructure counterparties, adding potential obligations.",
+    "Regulatory actions and lawsuits have led to fines and changes in business practices, and more are possible."
+  ],
+  "view": "For both share classes (GOOGL and GOOG), the filing supports caution on cash flow because capital spending is absorbing most operating cash and is set to rise significantly in 2026, but it also shows strong, profitable growth. The Overvalued rating (fair value $198.39 against $292.91) may be too harsh if heavy investment earns good returns, and too dependent on a temporarily depressed free cash flow. Headline profit includes large non-operating gains that should not be treated as recurring, so Low confidence is fair."
+}

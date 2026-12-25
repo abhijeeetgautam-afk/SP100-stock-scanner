@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-20",
+  "source": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm",
+  "business": "AbbVie develops and sells prescription medicines and aesthetic products across immunology, neuroscience, oncology and aesthetics. Its two biggest drugs, Skyrizi and Rinvoq, were about 42% of 2025 revenue.",
+  "financials": "Revenue rose 9% to $61.2 billion in 2025 as Skyrizi (up 50% to $17.6 billion) and Rinvoq (up 39% to $8.3 billion) more than offset a 50% drop in Humira to $4.5 billion. Net income stayed low at $4.2 billion after $7.4 billion of intangible amortization, a $6.5 billion contingent consideration charge and $847 million of impairments, while operating cash flow was $19.0 billion. Debt was $67.5 billion and shareholders' equity was negative $3.3 billion at year-end. Trailing figures to September 2026 show revenue of $66.0 billion, net income of $10.3 billion and free cash flow of $18.9 billion.",
+  "risks": [
+    "Heavy reliance on Skyrizi and Rinvoq means any loss of exclusivity, safety issue or competitive setback for either would hit results hard.",
+    "Humira's rapid decline from biosimilar competition shows how quickly sales can fall once a major biologic loses protection.",
+    "Medicare price setting covers Imbruvica from 2026, Vraylar and Linzess from 2027 and Botox from 2028, and more products could be selected.",
+    "Pipeline setbacks, such as the Venclexta trial in myelodysplastic syndrome missing its survival goal, could limit future growth."
+  ],
+  "view": "The filing only partly supports the Overvalued rating: the P/E of about 50 is inflated by non-cash and acquisition-related charges, and price to free cash flow of about 27 is a fairer guide. The three-year growth figure of under 2% also hides the Humira-to-Skyrizi/Rinvoq transition, so the model may be too low, especially with no US generic Rinvoq tablets expected before April 2037. High debt, negative equity and product concentration still argue for care."
+}

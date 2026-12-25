@@ -1,0 +1,13 @@
+{
+  "filed": "2026-01-29",
+  "source": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm",
+  "business": "ServiceNow sells subscriptions to a cloud platform that automates enterprise workflows and manages AI, mostly under contracts of about three years. Subscriptions were 97% of 2025 revenue, with a 98% renewal rate.",
+  "financials": "Revenue rose 21% to $13.3 billion in 2025 and net income rose to $1.7 billion, while total gross margin slipped to 78% from 79% and the effective tax rate rose to 23% from 18%. Operating cash flow was $5.4 billion against $868 million of capex, but stock-based compensation of $2.0 billion (15% of revenue) is a large part of that cash strength. Cash and securities totaled $10.1 billion versus $1.5 billion of notes due 2030, with $7.9 billion of purchase commitments and new debt expected to fund the Armis acquisition. Trailing operating margin is about 9.7%, and the extract does not explain trailing results after December 2025.",
+  "risks": [
+    "AI-native and larger competitors could offer alternatives that reduce demand or pressure pricing.",
+    "Data privacy, data residency and AI rules may raise costs or limit where services can be offered.",
+    "Because subscription revenue is recognized over time, weaker bookings or renewals show up only with a delay, and growth is expected to slow long term.",
+    "Acquisitions and the related borrowing may not deliver the expected benefits and could dilute shareholders or margins."
+  ],
+  "view": "Growth, renewals and cash flow support some upside, but the model's $136 fair value against an $80 price is a large gap and its confidence is Low. The model is likely to be too generous if it treats free cash flow as fully available to owners despite heavy stock compensation, or assumes past growth and margins continue through AI competition."
+}

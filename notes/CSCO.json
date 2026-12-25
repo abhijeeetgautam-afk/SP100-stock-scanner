@@ -1,0 +1,13 @@
+{
+  "filed": "2026-09-02",
+  "source": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/csco-20260725.htm",
+  "business": "Cisco sells networking, security, collaboration and observability hardware and software, plus support and professional services. Customers include businesses, public institutions, service providers and hyperscale cloud companies.",
+  "financials": "Fiscal 2026 revenue rose 12% to $63.3 billion (up 18% in the fourth quarter), led by 22% growth in Networking products, while services were flat and subscription revenue rose 1%. Operating margin improved to 24.3% from 20.8% and net income rose 30% to $13.3 billion despite a higher tax rate. Operating cash flow was flat at $14.2 billion as inventory rose to $5.7 billion from $3.2 billion; debt was $29.5 billion against $15.9 billion of cash and investments. Dividends and program buybacks totaled about $12.7 billion.",
+  "risks": [
+    "AI infrastructure demand relies on hyperscaler customers (about 6% of revenue), adding concentration and order-timing risk.",
+    "Memory costs and component shortages could pressure gross margin or delay shipments.",
+    "Higher inventory and purchase commitments could lead to write-downs if demand drops suddenly.",
+    "Reliance on contract manufacturers and suppliers exposes Cisco to tariffs, geopolitical disruption and capacity limits."
+  ],
+  "view": "The filing supports caution about valuation at about 35 times trailing earnings and 39 times free cash flow, given three-year revenue growth near 4% and flat operating cash flow. The model may underweight the recent AI-driven acceleration, so its high confidence in a $71 fair value (about 47% below the price) looks stronger than the evidence warrants."
+}

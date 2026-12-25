@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-24",
+  "source": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+  "business": "Merck discovers and sells prescription medicines and vaccines, led by the cancer drug Keytruda, and runs an Animal Health business serving livestock and pets.",
+  "financials": "2025 sales rose 1% to $65.01 billion: Keytruda grew to $31.68 billion, almost half the total, while Gardasil vaccine sales fell to $5.23 billion from $8.58 billion. GAAP net income rose 7% to $18.25 billion (adjusted $22.51 billion), but operating cash flow fell to $16.47 billion from $21.47 billion. Debt rose to $49.34 billion from $37.11 billion, against $52.61 billion of equity. Trailing net income is only $2.45 billion, far below 2025, and the extract does not explain why.",
+  "risks": [
+    "Heavy reliance on Keytruda means a loss of exclusivity or a competitive setback would hit profits and cash flow hard.",
+    "Gardasil sales in China dropped sharply in 2025 and are not expected to increase materially in 2026.",
+    "US government price setting already covers some Merck drugs, and the company expects Keytruda to be selected in 2027.",
+    "Research and acquisitions may not replace products that lose patent protection."
+  ],
+  "view": "The filing supports concern about Keytruda concentration and future pricing, but the Overvalued call looks unreliable in size because the trailing P/E of 140 and EV/EBITDA of 38 rest on unusually depressed earnings. This may reflect one-off acquisition-related charges (the Cidara deal closed in January 2026), but that is not confirmed by the extract, which also lacks Keytruda patent expiry dates."
+}

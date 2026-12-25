@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-19",
+  "source": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000024/cof-20251231.htm",
+  "business": "Capital One earns mostly interest on credit card, auto and other consumer and commercial loans funded largely by deposits. Since buying Discover in May 2025 it also earns fees from the Discover, PULSE and Diners Club payment networks.",
+  "financials": "2025 net revenue rose 37% to $53.4 billion, largely from Discover, but net income fell to $2.5 billion from $4.8 billion as the credit loss provision jumped to $20.7 billion (including an initial allowance on acquired loans) and integration costs raised expenses. Net interest margin improved to 7.84% and the net charge-off rate eased to 3.30%. The CET1 ratio was 14.3%, the loss allowance $23.4 billion (5.16% of loans), and the company paid $1.5 billion of common dividends and bought back $3.8 billion of stock. Trailing net income to September 2026 is $10.5 billion.",
+  "risks": [
+    "Integrating Discover's systems, compliance and regulatory remediation may cost more or take longer than expected.",
+    "A weaker economy or labor market could raise delinquencies and losses in a card-heavy loan book.",
+    "Legislation, regulation or merchant pressure could reduce card and network fees such as interchange.",
+    "The acquired payment networks could lose large merchants, licensees or volume to competing networks and payment methods."
+  ],
+  "view": "The filing shows 2025 earnings were depressed by acquisition accounting, so the trailing rebound is a better, though not yet proven, guide to earning power. A Fairly valued rating is reasonable at just under book value but about 1.6 times year-end tangible book, and the three-year revenue growth figure should not be read as organic."
+}

@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-19",
+  "source": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm",
+  "business": "Morgan Stanley earns trading, underwriting, advisory and lending revenue in Institutional Securities, and asset-based fees, transaction and interest income in Wealth Management and Investment Management. In 2025 those three segments had net revenues of $33.1 billion, $31.8 billion and $6.5 billion.",
+  "financials": "Net revenues rose from $54.1 billion in 2023 to $70.6 billion in 2025 (up 14% in the last year), and net income applicable to the firm rose 26% to $16.9 billion. The expense efficiency ratio improved to 68% from 71%, ROE was 16.6% and return on tangible equity 21.6%. The CET1 capital ratio was 15.0% (down from 15.9%), with $415.5 billion of deposits, $348.9 billion of borrowings and $385.9 billion of average liquidity resources. Operating cash flow swings widely and was negative in 2025, which is not a useful measure for a broker-dealer, and the extract did not include the detailed liquidity discussion.",
+  "risks": [
+    "Trading, investment banking and asset-based fees all depend on market levels and client activity, which can fall sharply.",
+    "Lower rates or clients moving cash out of deposits can reduce net interest income.",
+    "Large concentrated positions and lending exposures, including commercial real estate, can produce losses.",
+    "Federal Reserve capital and stress-test rules can restrict dividends and buybacks."
+  ],
+  "view": "The filing shows strong momentum and returns, which argues against a purely negative reading, but 2025 benefited from high markets and active capital markets that may not last. An Overvalued rating (price $169 versus $138 fair value, about 2.3 times book) is reasonable if returns revert toward 2023's 9.4% ROE, and too harsh if something near the 20% tangible-equity return goal proves durable."
+}

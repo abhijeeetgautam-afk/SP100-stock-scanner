@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-03",
+  "source": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026004994/cmcsa-20251231.htm",
+  "business": "Comcast earns subscription and service fees from broadband, wireless, video and voice under Xfinity, Comcast Business and Sky. It also makes money from NBCUniversal media, Peacock, film and TV studios and Universal theme parks.",
+  "financials": "2025 revenue was flat at $123.7 billion, operating income fell 11% to $20.7 billion and adjusted EBITDA slipped 1.8% to $37.4 billion. Net income rose to $20.0 billion, but that included a $9.4 billion pre-tax gain on the Hulu sale; trailing net income to September 2026 is $11.3 billion. Operating cash flow was $33.6 billion against $11.8 billion of capital spending, with about $98.9 billion of debt, $6.8 billion of buybacks and $4.9 billion of dividends. The 2025 figures still include Versant, the cable network business spun off in January 2026.",
+  "risks": [
+    "Fiber and fixed wireless competitors are pressuring broadband, where domestic customers fell by 711,000 in 2025.",
+    "Cord-cutting is eroding video and linear network revenue, with domestic video customers down 1.3 million.",
+    "Peacock still lost money in 2025, with $5.4 billion of revenue against $6.5 billion of costs.",
+    "A new broadband pricing structure and a free wireless line offer are expected to reduce average broadband revenue per customer."
+  ],
+  "view": "Low earnings and cash flow multiples support some case for value, but the filing challenges a fair value of $66 against a $27 price with high confidence. Revenue is flat, core connectivity is losing customers, and history includes a large one-off gain and the spun-off Versant business, so the model likely overstates the upside."
+}

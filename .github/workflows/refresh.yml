@@ -1,0 +1,46 @@
+name: Refresh data and deploy
+
+on:
+  schedule:
+    - cron: "30 22 * * 1-5" # weekdays, after the US market close
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -v
+      - name: Refresh market and SEC data
+        id: refresh
+        # If a data source is unavailable, publish the last committed data instead.
+        continue-on-error: true
+        env:
+          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
+        run: python -m scanner.build
+      - name: Flag a failed refresh
+        if: steps.refresh.outcome == 'failure'
+        run: echo "::warning::Data refresh failed; publishing the last committed data."
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deployment
+        uses: actions/deploy-pages@v4

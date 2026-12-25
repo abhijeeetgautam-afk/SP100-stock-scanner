@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-18",
+  "source": "https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/xom-20251231.htm",
+  "business": "ExxonMobil earns from producing oil and natural gas and from refining, trading and selling fuels, chemicals and specialty products worldwide. Upstream is the largest source of earnings.",
+  "financials": "Net income fell to $28.8 billion in 2025 from $33.7 billion (and $36.0 billion in 2023) even as oil-equivalent production rose to 4.7 million barrels a day. Energy Products earnings improved to $7.4 billion, while Upstream fell to $21.4 billion and Chemical Products to $0.8 billion; results include $1.9 billion of impairments. Operating cash flow was $52.0 billion against $28.4 billion of capital spending. The balance sheet is strong, with $43.5 billion of debt, though net debt to capital rose to 11.0% from 6.5%.",
+  "risks": [
+    "Earnings depend heavily on oil, gas, refining and chemical prices and margins that the company does not control.",
+    "Governments can restrict access to resources, permits, trade or dealings with certain countries and counterparties.",
+    "New supply, OPEC+ decisions or added refining and petrochemical capacity can depress prices and margins.",
+    "The energy transition and alternatives such as electric transport could reduce demand, while new lower-emission ventures depend on policy support."
+  ],
+  "view": "A modest premium to fair value and low leverage make Fairly valued a reasonable reading for a cyclical producer. Trailing earnings of $40.6 billion are well above 2025 and may not be a normal level, and trailing free cash flow of $43.0 billion looks high against about $23.6 billion for 2025, so it should be checked."
+}

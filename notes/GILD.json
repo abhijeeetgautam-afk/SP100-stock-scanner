@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-24",
+  "source": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm",
+  "business": "Gilead makes money mainly by selling prescription medicines, led by HIV treatment and prevention drugs such as Biktarvy and Descovy, with smaller lines in liver disease, cancer (including cell therapy) and COVID-19 treatment. It also earns some royalty and contract revenue.",
+  "financials": "Revenue was fairly flat at about $27 billion from 2021 to 2023 and reached $29.4 billion in 2025 (up 2%), with HIV sales of $20.8 billion up 6% and Veklury down 49%. Net income rose to $8.5 billion from $480 million, mostly because large 2024 acquisition research charges and impairments did not repeat. Operating cash flow was $10.0 billion against capital spending of $563 million, debt was $24.9 billion and equity $22.7 billion at year-end 2025. The twelve months to September 2026 show a $3.9 billion loss despite $31.0 billion of revenue and $13.8 billion of free cash flow; the 10-K extract does not explain the loss, which arose at least partly after the filing year.",
+  "risks": [
+    "Most revenue comes from HIV products, so competition, generics or a failure to launch successors would hit the whole company.",
+    "Cell therapy sales fell 7% in 2025 on competition, management expects a further decline in 2026, and the products depend on complex patient-specific manufacturing and logistics.",
+    "U.S. policy changes and pricing pressure are expected to offset part of 2026 growth, and gross-to-net deductions already rose to 41% of gross product sales.",
+    "Pipeline spending may not pay off, as shown by 2025 oncology trial setbacks, a clinical hold on some HIV candidates and a $590 million impairment."
+  ],
+  "view": "The filing gives moderate support to the Undervalued rating: HIV demand is growing, cash generation is strong and settlements push the earliest U.S. entry of certain Biktarvy generics to April 2036. The trailing loss and 2024's collapse in profit show that acquisition-related charges can swamp reported earnings, and a cash-flow-based value should be checked against what Gilead keeps spending on deals, such as the pending Arcellx acquisition. The model's Low confidence is appropriate."
+}

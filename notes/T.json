@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-09",
+  "source": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000120/t-20251231.htm",
+  "business": "AT&T charges consumers and businesses for wireless, fiber and other broadband and wireline services, and sells devices. It also provides wireless service in Mexico.",
+  "financials": "Revenue rose 2.7% to $125.6 billion in 2025, and operating margin was 19.2% versus 15.6% in 2024, when a $4.4 billion goodwill impairment weighed on results. Net income to common shareholders of $21.9 billion included a gain of about $5.6 billion on the DIRECTV sale, and TTM net income is $13.0 billion. Operating cash flow was $40.3 billion and capital spending $20.8 billion. Debt rose from $123.5 billion to $136.1 billion. Mobility and consumer fiber grew, while Business Wireline revenue fell 8.4% and lost $816 million at the operating level.",
+  "risks": [
+    "Legacy business wireline services are declining as AT&T decommissions its copper network.",
+    "Postpaid phone churn rose to 0.90% from 0.76% and postpaid phone net additions slowed.",
+    "Higher medical costs, weaker asset returns or rate changes could raise pension and benefit expense and funding needs.",
+    "Demand for chips and network parts from AI-related spending may pressure equipment supply and costs."
+  ],
+  "view": "Steady cash generation and about 9 times free cash flow lend some support to the Undervalued rating. Revenue growth is slow, debt is large and 2025 earnings were boosted by a one-off gain, so Low confidence is appropriate."
+}

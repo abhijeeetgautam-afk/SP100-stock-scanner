@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-24",
+  "source": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/wfc-20251231_d2.htm",
+  "business": "Wells Fargo earns interest on consumer and commercial loans and securities, and fees from wealth management, brokerage, cards, investment banking and markets. It had about $2.1 trillion of assets at the end of 2025.",
+  "financials": "2025 revenue rose 2% to $83.7B, as fee income grew 5% while net interest income was about flat and net interest margin fell to 2.64% from 2.73%. Net income rose 8% to $21.3B and diluted EPS 17% to $6.26, helped by a lower credit loss provision ($3.7B versus $4.3B), with expenses about flat. Loans grew 8% and deposits 4%; net charge-offs fell, but nonperforming assets rose to $8.5B and allowance coverage declined to 1.45% from 1.60%. The common equity tier 1 ratio fell to 10.61% from 11.07%, still above the 8.50% requirement, and the liquidity coverage ratio was 119%.",
+  "risks": [
+    "A weaker economy, higher unemployment or falling home prices would raise charge-offs and reserve needs.",
+    "As one of the largest commercial and commercial real estate lenders in the US, it is exposed to losses in those portfolios, including office property.",
+    "Rate and yield curve changes could compress net interest margin or cause losses on debt securities.",
+    "Fee income from wealth, brokerage, investment banking and trading depends on market values and activity."
+  ],
+  "view": "The filing is consistent with Fairly valued: returns improved (return on tangible common equity 14.6%) and the model's fair value is only moderately above the price. Credit costs are cyclical and recent EPS growth leaned partly on lower provisions, while operating cash flow swings are not a useful signal for a bank."
+}

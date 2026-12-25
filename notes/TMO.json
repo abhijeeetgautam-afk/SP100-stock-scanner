@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-26",
+  "source": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000018/tmo-20251231.htm",
+  "business": "Thermo Fisher sells scientific instruments, reagents, consumables, diagnostics and laboratory products. It also provides drug development and manufacturing services to pharmaceutical, biotech, healthcare, academic and industrial customers.",
+  "financials": "Revenue rose 4% to $44.6 billion in 2025, but organic growth was only 2%; TTM revenue is $47.4 billion. GAAP operating margin was 17.4% (22.7% adjusted), and net income was $6.7 billion with an unusually low 7.5% tax rate helped by deferred tax benefits. Operating cash flow fell from $8.7 billion to $7.8 billion, partly on working capital and tax payment timing. Debt rose from $31.3 billion to $39.4 billion, with $9.9 billion of cash, amid acquisitions and $3.0 billion of buybacks.",
+  "risks": [
+    "Academic and government demand declined in 2025 amid U.S. funding uncertainty, and China sales also fell.",
+    "Tariffs, related currency effects and China's local-supplier rules can reduce sales and margins.",
+    "Capital is deployed mainly on acquisitions, which adds debt and integration risk, including the pending Clario deal.",
+    "Continued runoff of COVID-19 vaccine and therapy work has offset part of pharma and biotech growth."
+  ],
+  "view": "A P/E of about 38 alongside slow organic growth supports caution. The model may overstate the gap, though, because GAAP earnings carry large acquisition-related charges (2025 adjusted EPS was $22.87 against $17.74 GAAP) and flat three-year revenue reflects in part the fading of COVID-19 work."
+}

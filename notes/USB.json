@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-23",
+  "source": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000011/usb-20251231.htm",
+  "business": "U.S. Bancorp earns interest on loans and securities funded largely by deposits. It also earns fees from payments, cards, merchant processing, trust and investment management, mortgage banking and capital markets.",
+  "financials": "2025 net revenue rose 4.4% to $28.7B (net interest income up 2.2%, fee income up 7.6%) while expenses fell 2.0%. Net income was $7.6B and diluted EPS $4.62, up 21.9%, with part of the gain from the absence of 2024 merger, FDIC and other notable charges. Credit was stable, with net charge-offs of 0.57% of loans, lower nonperforming assets and an allowance of 2.03% of loans. The common equity tier 1 ratio was 10.8%, deposits $522.2B and long-term debt $60.8B; the extract did not cover liquidity detail.",
+  "risks": [
+    "Falling rates or deposit competition and mix shifts could reduce net interest income and margin.",
+    "An economic downturn, higher unemployment or weaker commercial real estate occupancy could raise loan losses.",
+    "Regulatory changes, including capital and liquidity rules or a credit card interest rate cap, could hurt returns.",
+    "The pending BTIG acquisition may not deliver expected benefits or may cost more to integrate."
+  ],
+  "view": "The filing shows improving efficiency, a 13.0% return on common equity and stable credit, which supports at least the Fairly valued label; the model's fair value is above the price. Banks are cyclical, so returns at this level may not persist through a credit downturn."
+}

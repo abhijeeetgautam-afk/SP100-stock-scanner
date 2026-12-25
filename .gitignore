@@ -1,0 +1,5 @@
+# Local cache of SEC filings and price data
+.cache/
+__pycache__/
+*.pyc
+.env

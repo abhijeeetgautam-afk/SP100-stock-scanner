@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-06",
+  "source": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm",
+  "business": "RTX sells aerospace and defense equipment, spare parts and services through three segments: Collins Aerospace, Pratt & Whitney and Raytheon. Its customers include aircraft makers, airlines and the U.S. and foreign governments.",
+  "financials": "Sales rose from $68.9 billion in 2023 to $80.7 billion in 2024 and $88.6 billion in 2025, while operating margin improved from 5.2% to 8.1% and then 10.5%. Net income was $6.7 billion in 2025 and $8.4 billion on a trailing twelve month (TTM) basis. Operating cash flow was $10.6 billion in 2025 against $2.6 billion of capital spending, and debt fell from $43.8 billion in 2023 to $37.9 billion. Backlog reached $268 billion, up from $218 billion a year earlier.",
+  "risks": [
+    "A rare powder metal condition requires accelerated inspections of the PW1100 engines that power the A320neo family.",
+    "Fixed-price defense contracts, especially development work, leave RTX bearing cost overruns from inflation, supply problems or technical setbacks.",
+    "A U.S. executive order may limit dividends and buybacks for defense contractors judged to be underperforming.",
+    "China has announced sanctions against the Raytheon business and a Collins joint venture, which could disrupt operations or suppliers."
+  ],
+  "view": "The high multiples (about 34 times earnings and 30 times free cash flow) give the Overvalued rating some support. However, rising margins and a much larger backlog suggest trailing figures and the weak 2023 base may understate future earnings, so a Medium-confidence view seems reasonable rather than firm."
+}

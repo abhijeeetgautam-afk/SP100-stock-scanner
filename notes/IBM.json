@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-24",
+  "source": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/ibm-20251231.htm",
+  "business": "IBM sells hybrid cloud and AI software, consulting services, and servers and storage for mission-critical work. It also finances client purchases.",
+  "financials": "Revenue rose to $67.5 billion in 2025 from $62.8 billion and net income to $10.6 billion from $6.0 billion, but 2025 included an income tax benefit from resolved audits and 2024 carried a $3.1 billion pension settlement charge ($2.4 billion after tax), so the jump overstates underlying growth. Operating cash flow was steady at $13.2 billion with $1.1 billion of capital spending. Debt rose to $67.7 billion against $32.6 billion of equity, of which $15.1 billion is financing-segment debt. The extract's results section covers only the small financing segment, so software, consulting and infrastructure trends are not covered.",
+  "risks": [
+    "IBM may fail to commercialize hybrid cloud, AI and quantum innovation fast enough against many competitors.",
+    "Client adoption and profitable business models in AI and other growth areas remain uncertain.",
+    "Acquisitions may miss their targets and add debt.",
+    "Tax authority reviews could change results, with $6.7 billion of unrecognized tax benefits at year-end 2025."
+  ],
+  "view": "The filing broadly fits a Low-confidence Fairly valued rating ($311.60 fair value against $284.53), given steady cash flow and high debt. A trailing P/E of about 24 should be checked for tax benefits in the earnings base, and the extract does not cover segment growth needed to judge the premium."
+}

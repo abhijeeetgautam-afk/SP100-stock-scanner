@@ -1,0 +1,13 @@
+{
+  "filed": "2026-10-16",
+  "source": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
+  "business": "Accenture sells consulting and managed services, plus some platforms and software, to large companies and governments, helping them with strategy, technology, operations and AI. Revenue in fiscal 2026 was split about evenly between consulting and managed services.",
+  "financials": "Fiscal 2026 revenue rose 6% to $74.2B (5% in local currency) and new bookings rose 5% to $84.5B, while operating margin improved to 15.4% from 14.7% (15.8% vs 15.6% excluding business optimization costs of $308M and $615M). Diluted EPS rose 12% to $13.56, or 8% on an adjusted basis. Operating cash flow was $12.4B against $743M of capital spending, and $11.5B went to buybacks and dividends. Cash was $12.8B, but debt rose to $10.1B from $5.1B and acquisition spending jumped to about $4.9B.",
+  "risks": [
+    "Clients can cut or delay discretionary work, and many consulting contracts run under 12 months and can be ended on 30 days' notice.",
+    "AI and other new technology can replace some existing services or shift client budgets, and clients, partners and AI-native firms are building competing capabilities.",
+    "Economic and geopolitical uncertainty, including the Middle East conflict, can hurt demand, and U.S. federal business declined in fiscal 2026.",
+    "Growth relies partly on a steady stream of acquisitions (17 in fiscal 2026) that must pay off."
+  ],
+  "view": "The filing supports a solid, cash-generative business at a modest multiple (P/E about 15.8, P/FCF about 12.5), which fits some undervaluation. It is much less clear that it supports a fair value of $402 against a price of $226 with High confidence, since revenue growth is mid-single-digit (about 5% a year over three years) and AI disruption is a live question, so the model may be too optimistic about the size of the gap."
+}

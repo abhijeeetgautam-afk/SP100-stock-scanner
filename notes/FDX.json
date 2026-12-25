@@ -1,0 +1,13 @@
+{
+  "filed": "2026-07-20",
+  "source": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000105/fdx-20260531.htm",
+  "business": "FedEx charges customers to move packages and freight by air and ground worldwide, plus related logistics and customs services. It spun off most of its less-than-truckload business, FedEx Freight, on June 1, 2026.",
+  "financials": "Revenue rose 8% to $94.7 billion in the year to May 2026 and operating income 5% to $5.5 billion, with operating margin about flat at 5.8%; Federal Express improved while FedEx Freight profit fell 59%. Net income of $4.4 billion included a $647 million non-cash pension gain, while spin-off costs were $738 million. Operating cash flow of $8.9 billion less $3.8 billion of capital spending left about $5.1 billion, and debt rose to $25.7 billion from $20.6 billion against $31.6 billion of equity. These annual figures include the spun-off Freight business, and the extract does not explain why trailing net income is as high as $8.6 billion.",
+  "risks": [
+    "Trade policy changes and tariffs have reduced shipping demand, and tariff refunds are uncertain and subject to customer class action lawsuits.",
+    "The MD-11 aircraft grounding disrupted operations, with full return to service expected only by the end of calendar 2026.",
+    "Demand is cyclical while the air network has high fixed costs that are hard to adjust quickly.",
+    "Fuel is unhedged, so results depend on surcharges keeping pace with prices."
+  ],
+  "view": "The filing is consistent with a Fairly valued, low-confidence rating, showing improving parcel profits but thin margins and cyclical exposure. The comparison is muddied by the spin-off, fiscal year change, tariff refunds and one-off gains, and the trailing 25% return on equity and 8.7% net margin should not be treated as recurring."
+}

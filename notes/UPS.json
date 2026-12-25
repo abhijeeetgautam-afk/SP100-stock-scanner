@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-17",
+  "source": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026008432/ups-20251231.htm",
+  "business": "UPS charges for delivering packages through its global air and ground network and for supply chain services such as contract logistics, freight forwarding, customs brokerage and healthcare logistics.",
+  "financials": "Revenue fell 2.6% in 2025 to $88.7 billion as daily package volume dropped 7.0%, partly offset by 6.6% higher revenue per piece. Operating profit fell 7.1% to $7.9 billion (8.9% margin) and net income was $5.6 billion, helped by a sale-leaseback gain of $0.30 per share and reduced by transformation and aircraft retirement costs. Operating cash flow fell to $8.5 billion, leaving about $4.8 billion after capital spending, less than the $5.4 billion of dividends paid. Debt rose to about $24.1 billion from $21.3 billion against $16.2 billion of equity.",
+  "risks": [
+    "UPS is deliberately cutting volume from Amazon (10.6% of 2025 revenue) by half from 2024 levels, and may not remove the related costs fast enough.",
+    "The Teamsters national agreement expires July 31, 2028, and strikes or threats of them can drive customers away.",
+    "Tariffs and de minimis changes have reduced China-to-US volume and pressured international margins.",
+    "Network closures and job cuts carry execution risk and may bring further costs."
+  ],
+  "view": "The filing broadly supports a Fairly valued rating: earnings and revenue are shrinking, but the company expects about $3 billion of savings in 2026. Dividend coverage and higher debt are cautions, and normalized earnings are uncertain during the restructuring, which fits the model's Low confidence."
+}

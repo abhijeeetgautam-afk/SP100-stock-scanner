@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-18",
+  "source": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/bkng-20251231.htm",
+  "business": "Booking Holdings earns commissions and related fees when travelers reserve accommodations and other travel through Booking.com, Priceline and Agoda, with further income from payments, advertising and restaurant services (KAYAK, OpenTable).",
+  "financials": "Revenue rose about 13% to $26.9 billion in 2025 (about 3 points from currency), yet net income fell to $5.40 billion from $5.88 billion; the extract did not explain the drop. TTM revenue is $28.1 billion, net income $7.18 billion and operating margin about 33%. Operating cash flow was $9.4 billion against only $0.32 billion of capital spending. Debt rose to $18.7 billion and shareholders' equity is negative $5.6 billion.",
+  "risks": [
+    "AI assistants and agents from large technology firms or new entrants could book travel directly and bypass online travel agencies.",
+    "Much traffic comes through Google and other third-party platforms, whose changes can raise marketing costs or cut bookings.",
+    "The company faces heavier EU regulation as a designated gatekeeper, along with digital services taxes in various countries.",
+    "Travel demand is discretionary and can drop quickly with economic weakness or geopolitical events."
+  ],
+  "view": "Strong cash generation at about 12.5 times free cash flow supports the idea that the shares are not expensive. A fair value more than double the price, with High confidence, looks aggressive given the risk of AI disruption, lower 2025 net income and negative equity. Cash flow may also be helped by the shift to merchant bookings, where travelers generally pay at booking."
+}

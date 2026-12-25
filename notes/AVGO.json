@@ -1,0 +1,13 @@
+{
+  "filed": "2026-12-16",
+  "source": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "business": "Broadcom sells semiconductors, notably custom AI accelerators and networking chips, and infrastructure software such as VMware's private cloud products. Semiconductors were 70% of fiscal 2026 revenue.",
+  "financials": "Fiscal 2026 revenue rose 67% to $106.5B, with semiconductors up 103% on AI demand and software up 17%, while operating margin expanded to 51% from 40% and net income nearly doubled to $45.5B. Operating cash flow was $47.2B against $2.0B of capital spending, funding $12.4B of dividends, $8.5B of buybacks and net debt paydown. Cash was $28.6B and outstanding debt $58.8B. Receivables rose to $19.9B from $7.1B and inventory to $5.7B from $2.3B, and the tax rate moved to 13.0% from a benefit the year before.",
+  "risks": [
+    "One distributor accounted for 49% of revenue and the top five end customers for about 50%, so a change in a few AI buyers' plans would matter a lot.",
+    "The AI-driven upturn may not last if customers cannot finance or profit from their infrastructure spending.",
+    "Export controls, tariffs and U.S.-China tensions could block sales or disrupt supply.",
+    "Vendor financing arrangements and contingent guarantees add potential cash claims; the extract did not give their size."
+  ],
+  "view": "A P/E near 43 and dependence on a few AI customers support some caution behind the Overvalued call. The model could be too low if AI demand keeps growing as it did this year, while some software growth reflects license revenue recognized under new contract terms (no termination for convenience) and three-year growth includes the VMware acquisition, so neither trend should simply be extrapolated."
+}

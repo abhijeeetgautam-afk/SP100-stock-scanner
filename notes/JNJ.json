@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-11",
+  "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm",
+  "business": "Johnson & Johnson makes money from prescription medicines (Innovative Medicine, $60.4 billion of 2025 sales) and medical devices and vision products (MedTech, $33.8 billion).",
+  "financials": "Sales rose 6.0% to $94.2 billion in 2025, with volume up 8.4% and price down 3.1%, even as Stelara fell 41% to $6.1 billion. Net income rose to $26.8 billion from $14.1 billion; the cash flow discussion mentions a gain on asset or business sales but the extract does not quantify it. Operating cash flow was $24.5 billion against $4.8 billion of capital spending. Debt rose to $47.9 billion and net debt to $27.8 billion from $12.1 billion, mainly reflecting acquisitions including the roughly $14.5 billion Intra-Cellular deal.",
+  "risks": [
+    "Biosimilars and generics are eroding Stelara and threaten Simponi and Opsumit.",
+    "Legal obligations remain, including a talc reserve of about $3.4 billion and about $1.1 billion to settle opioid litigation.",
+    "Volume-based procurement in China is hurting surgery and orthopaedics sales.",
+    "Medicare Part D redesign and payer pressure are lowering prices on several drugs."
+  ],
+  "view": "The filing shows solid growth beyond Stelara, which challenges the High confidence of the Overvalued rating ($180.26 fair value against $257.76). Trailing net income of $16.1 billion is far below 2025's $26.8 billion, so the P/E of about 39 and the fair value depend heavily on one-off items that the extract does not explain."
+}

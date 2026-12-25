@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-20",
+  "source": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/c-20251231.htm",
+  "business": "Citigroup is a global bank earning interest and fees from corporate cash management and securities services, markets trading, investment and corporate banking, wealth management and U.S. consumer banking including cards. Net interest income was $59.8B of $85.2B revenue in 2025.",
+  "financials": "Revenue rose 6% in 2025 to $85.2B and net income 13% to $14.3B (diluted EPS $6.99 vs $5.94), with operating expenses of $55.1B and an efficiency ratio improving to 64.7%. Credit provisions were high at $10.3B, and return on tangible common equity was still only 7.7%. The CET1 ratio slipped to 13.18% from 13.63% after $13.3B of buybacks (total payout 133%), with $315.8B of long-term debt, $1.40T of deposits and a 115% liquidity coverage ratio. The divestiture-related and All Other businesses lost money, and a 25% Banamex stake sale affected equity.",
+  "risks": [
+    "Falling interest rates or a flat or inverted yield curve would generally lower net interest income.",
+    "Capital returns depend on stress test results, buffers and changing capital rules.",
+    "A possible cap on credit card interest rates and other regulatory changes could hurt the business.",
+    "Tariffs, China-related tensions and conflicts could raise credit losses and disrupt Citi's international operations."
+  ],
+  "view": "The filing fits a Fairly valued, Low confidence call: the stock trades around book value and about 10.7 times trailing earnings, while returns are improving but still low. Trailing net income ($17.9B) is well above the 2025 figure used in the model data ($13.1B), so the outcome depends on whether that improvement lasts through the credit cycle."
+}

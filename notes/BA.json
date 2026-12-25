@@ -1,0 +1,13 @@
+{
+  "filed": "2026-01-30",
+  "source": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+  "business": "Boeing makes commercial jets, builds military aircraft, weapons and space systems, and sells maintenance, parts and support services.",
+  "financials": "Revenue rebounded to $89.5 billion in 2025 from $66.5 billion in 2024, and operating results swung from a $10.7 billion loss to a $4.3 billion profit. That profit relies on a gain from the Digital Aviation Solutions sale ($10.55 billion in cash proceeds): Commercial Airplanes still lost $7.1 billion and Defense lost $128 million. Operating cash flow of $1.07 billion did not cover $2.9 billion of capital spending, and TTM free cash flow is only $16 million. Debt was $54.1 billion against $5.5 billion of equity, which had been negative in prior years.",
+  "risks": [
+    "Planned 737 and 787 production increases depend on production quality and, for the 737, FAA agreement, and could be delayed.",
+    "The 777X, with first delivery now expected in 2027, took $4.9 billion of loss charges in 2025 and could take more.",
+    "Fixed-price defense development programs have caused large charges and still face technical and schedule challenges.",
+    "Strikes have disrupted production in 2024 and 2025, and several engineering union contracts were due to expire in 2026 (the extract does not give the outcome)."
+  ],
+  "view": "The filing challenges a Fairly valued call based on current earnings, because TTM net income of $7.3 billion, the 10% operating margin and the return on equity of over 100% appear inflated by the one-off sale gain. Using operating earnings does not remove it, since the gain sits inside operating profit. The value depends on a turnaround in production and cash flow that past figures cannot show, so the $146 fair value should be treated as unreliable."
+}

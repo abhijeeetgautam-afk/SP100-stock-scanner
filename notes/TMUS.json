@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-11",
+  "source": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/tmus-20251231.htm",
+  "business": "T-Mobile US sells wireless and broadband service to postpaid, prepaid and wholesale customers under the T-Mobile, Metro and Mint brands. It also sells phones and other devices, often on installment plans.",
+  "financials": "2025 revenue rose 8% to $88.3B, with postpaid service revenue up 11% helped by the UScellular and fiber venture deals, while wholesale revenue fell 16%. Operating income rose only 1% to $18.3B and net income fell 3% to $11.0B, reflecting higher costs, severance, a $278M software impairment, interest and joint venture losses. Operating cash flow rose 25% to $28.0B, but company-defined adjusted free cash flow, which counts securitization proceeds previously shown under investing, rose a smaller 6% to $18.0B. Debt rose to $86.3B as the company spent $10.0B on buybacks, $4.1B on dividends and money on acquisitions and ventures.",
+  "risks": [
+    "A saturating market and intense competition from AT&T, Verizon, cable and satellite providers could pressure prices, margins and customer growth.",
+    "Cyberattacks remain a persistent threat, and the 2021 and 2023 incidents already led to significant costs.",
+    "Acquisitions and fiber joint ventures such as UScellular, Metronet and Lumos carry integration and performance risk.",
+    "A large and rising debt load raises interest costs and may limit future borrowing flexibility."
+  ],
+  "view": "The filing supports a reasonably modest valuation given strong cash generation, but it challenges the size of the gap implied by the Undervalued rating. Part of 2025 growth was acquired, profit slipped and leverage rose, so a model extrapolating the earnings jump from 2021-2022 levels is likely too generous; its confidence is Low."
+}

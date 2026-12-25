@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-20",
+  "source": "https://www.sec.gov/Archives/edgar/data/1800/000162828026010185/abt-20251231.htm",
+  "business": "Abbott sells medical devices, diagnostic tests, nutritional products and branded generic drugs (mainly in emerging markets). International markets account for 61% of sales.",
+  "financials": "Revenue grew to $44.3 billion in 2025 from $42.0 billion, with operating margin up to 18.2% from 16.3%; medical devices grew about 12% excluding currency while diagnostics fell 4.5% as COVID testing faded and China remained difficult. Net income was $6.5 billion against $13.4 billion in 2024, an unusually high year that the extract does not explain. Operating cash flow was $9.6 billion, long-term debt $12.9 billion and cash plus short-term investments $8.9 billion at year-end. Trailing figures to September 2026 are weaker (13.8% operating margin, $4.7 billion net income) and imply much higher debt, which the 10-K predates and does not explain.",
+  "risks": [
+    "The pending Exact Sciences acquisition (about $21 billion of equity value) adds borrowing and integration risk and may not deliver the expected benefits.",
+    "Diagnostics is pressured by China's volume-based procurement programs and lower COVID test demand, with segment operating earnings down 16% in 2025.",
+    "Complex manufacturing and reliance on some single suppliers expose Abbott to discarded batches, recalls and product liability costs.",
+    "Rebates are large and estimated, with one percentage point more on rebated gross sales cutting net sales by about $225 million."
+  ],
+  "view": "The filing shows a diversified, improving business with a strong device franchise, but not growth that obviously justifies about 40 times trailing earnings, so it broadly supports the Overvalued rating. The model's near-zero three-year revenue growth is depressed by the loss of COVID testing sales and probably understates the underlying business. Trailing results after year-end, including the effect of the Exact Sciences deal, need checking in later filings."
+}

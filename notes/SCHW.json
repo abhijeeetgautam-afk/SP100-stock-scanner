@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-25",
+  "source": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000009/schw-20251231.htm",
+  "business": "Schwab provides brokerage, banking, wealth and asset management, and custody services to individuals and independent advisors. It earns mainly from interest on client cash and loans, asset-based fees, bank deposit account fees and trading.",
+  "financials": "Net revenue rose 22% to $23.9 billion in 2025 after $19.6 billion in 2024, and pre-tax margin expanded from 39.2% to 47.9%. Net income was $8.9 billion, or $8.4 billion to common shareholders, and TTM net income is $10.3 billion on $27.1 billion of revenue. Client assets reached $11.9 trillion, with $519 billion of core net new assets. Debt was $24.1 billion against $49.4 billion of equity, and the Tier 1 leverage ratio was 9.3% (7.1% adjusted). Operating cash flow swings widely from year to year, so it is a poor measure of earnings here.",
+  "risks": [
+    "Clients moving cash out of low-yielding sweep balances can force Schwab into higher-cost funding, as happened after rates rose in 2022 and 2023.",
+    "Falling interest rates could reduce net interest revenue and bank deposit account fees.",
+    "The deposit account agreement with TD institutions requires minimum and maximum balances that limit flexibility.",
+    "Proposed capital rules could require unrealized securities losses to count against regulatory capital."
+  ],
+  "view": "The filing is broadly consistent with a Fairly valued rating at about 16 times earnings, given strong asset gathering and profitability. Earnings depend on rates, market levels and trading activity, and revenue fell 9% as recently as 2023, so Low confidence is appropriate and free cash flow multiples should carry little weight."
+}

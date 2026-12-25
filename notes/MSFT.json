@@ -1,0 +1,13 @@
+{
+  "filed": "2026-07-29",
+  "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+  "business": "Microsoft sells cloud and AI services (Azure), software subscriptions and licences such as Microsoft 365, Dynamics and Windows, and earns from LinkedIn, search advertising, Xbox and devices.",
+  "financials": "Revenue for the year to June 2026 rose 18% to $331.8 billion and operating income 21% to $155.2 billion, with Azure up 41% and commercial contracted-but-unrecognised revenue up 84% to $678 billion. Net income rose 31% to $133.7 billion, including a $5.0 billion gain on OpenAI investments; adjusted net income rose 22%. Operating cash flow reached $182.9 billion, but capital spending rose to $115.9 billion from $64.6 billion, and Microsoft Cloud gross margin slipped to 66%. The balance sheet is strong, with $40.3 billion of debt against $442.4 billion of equity.",
+  "risks": [
+    "Very large AI and datacenter spending is being made ahead of revenue that may arrive late or fall short.",
+    "Overestimating demand could leave capacity underused and lead to asset impairments.",
+    "Datacenter growth depends on land, power and components, some with very few qualified suppliers.",
+    "AI competition comes from other cloud providers, open-source models and frontier model firms, some of which are also partners."
+  ],
+  "view": "The filing shows strong, broad growth and a sound balance sheet, consistent with a Fairly valued rating or somewhat better. The main uncertainty is the return on capital spending, which holds trailing free cash flow to $60.0 billion (price about 58 times that), and investment gains or losses on OpenAI add noise to earnings."
+}

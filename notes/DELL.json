@@ -1,0 +1,13 @@
+{
+  "filed": "2026-03-16",
+  "source": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm",
+  "business": "Dell sells servers (including AI-optimized servers), storage and networking through its Infrastructure Solutions Group and PCs and peripherals through its Client Solutions Group. It also earns from support services and customer financing.",
+  "financials": "Revenue rose 19% to $113.5 billion in fiscal 2026 and net income 30% to $5.9 billion, led by AI servers. That mix cut gross margin to 20.0% from 22.2%, though lower operating expenses lifted operating margin to 7.2% from 6.5%. Operating cash flow was $11.2 billion and free cash flow $8.6 billion, with cash of $11.5 billion against $31.5 billion of debt (including financing-related debt) and negative shareholders' equity of $2.5 billion. Trailing figures to October 2026 are much higher, at $179.1 billion of revenue and $15.5 billion of net income.",
+  "risks": [
+    "Growth is shifting toward AI-optimized servers, which lower the company's gross margin rate.",
+    "Dell depends on single-source or limited-source suppliers and a few contract manufacturers, mostly in Asia, while holding minimal inventory.",
+    "The PC business is exposed to longer replacement cycles and weaker demand.",
+    "Infrastructure sales face pressure from public cloud providers and could suffer if customers do not adopt Dell's AI offerings."
+  ],
+  "view": "The filing supports caution around the Low-confidence Fairly valued rating. Trailing net income is about 2.6 times fiscal 2026, so both the P/E of about 15 and the $417.24 fair value (price $369.71) depend on the AI server surge lasting, which may be cyclical. Negative equity also makes book-value and return-on-equity measures unusable."
+}

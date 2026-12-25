@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-06",
+  "source": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000037/unp-20251231.htm",
+  "business": "Union Pacific earns freight charges for moving bulk, industrial and premium (automotive and intermodal) goods by rail across 23 states in the western two-thirds of the US, with links to Mexico and Canada.",
+  "financials": "Revenue rose only 1% in 2025 to $24.5 billion, while operating income rose 1% to $9.8 billion with a 59.8% operating ratio. Net income was $7.1 billion and earnings per share rose 8% to $11.98. Operating cash flow was $9.3 billion, including a $0.3 billion bonus depreciation benefit, against $3.8 billion of capital spending; the company's own free cash flow measure, after investing and dividends, was $2.3 billion. Debt was about $31.8 billion against $18.5 billion of equity.",
+  "risks": [
+    "Common carrier rules require it to haul hazardous materials, where an accident could cost more than insurance covers.",
+    "Trade disruption with Mexico, Canada or Asia would hit a significant share of traffic, and lower international intermodal volume is expected in 2026.",
+    "Swings in commodity and customer demand can leave the network either underused or congested.",
+    "Severe weather and natural events can cut rail lines and disrupt customers."
+  ],
+  "view": "Flat multi-year revenue and about 26 times trailing free cash flow support the model's Overvalued call, though very high margins and returns may justify some premium to its $216 fair value. The filing mentions acquisition-related costs but the extract does not describe the deal, so any effect of it on value is not assessed here."
+}

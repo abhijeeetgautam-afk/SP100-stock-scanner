@@ -1,0 +1,13 @@
+{
+  "filed": "2026-01-29",
+  "source": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm",
+  "business": "GE Vernova sells and services power generation equipment (mainly gas turbines, plus nuclear, hydro and steam), wind turbines and electric grid equipment.",
+  "financials": "Revenue rose 9% to $38.1 billion in 2025 and operating income to $1.4 billion, still a thin margin of under 4%. Net income of $4.9 billion was mainly lifted by a $2.9 billion tax benefit from a valuation allowance release. Power and Electrification improved, but Wind lost $598 million at the segment EBITDA level, and backlog grew 26% to $150.2 billion with little debt at year-end. Trailing free cash flow of $17.1 billion compares with $3.7 billion reported for 2025, a jump the extract does not explain, and a roughly $5.3 billion Prolec GE purchase was to be half debt-funded.",
+  "risks": [
+    "Wind remains loss-making and U.S. policy uncertainty has reduced onshore wind orders.",
+    "Capacity expansion could outrun demand if slot reservations and orders are delayed or cancelled.",
+    "Quality failures in turbines, wind or grid equipment could bring large warranty, delay and damage costs.",
+    "Long-term service contract profits, particularly in Gas Power, depend on accurate estimates of durability and costs."
+  ],
+  "view": "The filing supports strong demand, especially for gas turbines and grid equipment, but current operating profit is small relative to the valuation, which is consistent with Overvalued. Low confidence is right because margins may rise sharply as backlog converts, while trailing net income, 91% return on equity and free cash flow look unreliable as a recurring base."
+}

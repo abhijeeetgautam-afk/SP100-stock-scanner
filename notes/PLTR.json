@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-17",
+  "source": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+  "business": "Palantir sells software platforms (Gotham, Foundry, Apollo and AIP) that connect organizations' data and AI models to their operations. In 2025, 54% of revenue came from government customers, 46% from commercial ones and 74% from the U.S.",
+  "financials": "Revenue grew 56% to $4.5 billion in 2025 with an 82% gross margin, and operating income rose to $1.4 billion from $310 million. Trailing figures to September 2026 show $7.3 billion of revenue, $3.7 billion of net income, a 46% operating margin and $4.1 billion of free cash flow. Capital spending is very light and the model records no debt. Total remaining deal value was $11.2 billion, up 105%, but it assumes all options are exercised and nothing is terminated, and reported profit includes large one-off or non-operating gains according to the model warning.",
+  "risks": [
+    "Many contracts can be terminated for convenience, so the reported deal value may not all become revenue.",
+    "Revenue is concentrated, with the top twenty customers averaging $93.9 million each in 2025.",
+    "Government budgets, priorities and award timing can change and affect a majority source of revenue.",
+    "Founders Cohen, Karp and Thiel hold concentrated voting power through a multi-class share structure."
+  ],
+  "view": "Growth and profitability are far stronger than in the older history, so a model anchored on past results may understate fair value. Even so, a P/E near 194 and price to sales near 74 require very high growth for many years, which the filing says cannot be assumed, so the direction of the Overvalued rating is plausible while the exact fair value deserves its Low confidence."
+}

@@ -1,0 +1,13 @@
+{
+  "filed": "2026-03-02",
+  "source": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000062/unh-20251231.htm",
+  "business": "UnitedHealth collects premiums for health insurance through UnitedHealthcare and earns product and service revenue through Optum, which provides care delivery, pharmacy services and health data and technology. Risk-based premiums are nearly 80% of revenue.",
+  "financials": "Revenue grew 12% in 2025 to $447.6 billion, but operating earnings fell 41% to $19.0 billion and net income fell to $12.1 billion from $14.4 billion. The medical care ratio jumped to 89.1% from 85.5% and operating margin fell to 4.2% from 8.1% as medical costs ran well above pricing. Results also include $2.5 billion of restructuring and other charges, a $799 million reserve tied to cyberattack-related provider loans and a $568 million net portfolio gain. Operating cash flow declined to $19.7 billion and debt was about $78.4 billion against $100.1 billion of equity.",
+  "risks": [
+    "Medical costs may again exceed what was built into premiums, which cannot usually be recovered within the contract period.",
+    "Medicare Advantage rates remain pressured, with the 2027 advance notice far below expected cost trend, and membership is expected to shrink in 2026.",
+    "Medicaid state rates lag actual care needs, pressuring margins, and membership losses are expected in 2026.",
+    "Optum Health's value-based care contracts are loss-exposed, including a $623 million reserve for expected 2026 losses."
+  ],
+  "view": "The filing shows that depressed 2025 earnings include some one-off charges, so a recovery case is reasonable. It challenges the scale of the model's $602 fair value, about 72% above the price, which appears to need margins close to earlier levels while rate pressure and membership contraction continue."
+}

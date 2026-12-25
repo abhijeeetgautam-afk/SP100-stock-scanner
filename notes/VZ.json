@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-17",
+  "source": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000007/vz-20251231.htm",
+  "business": "Verizon sells wireless, fiber and fixed wireless broadband and related services to consumers, businesses and government, plus phones and other devices. The consumer segment was about 77% of 2025 revenue.",
+  "financials": "2025 revenue rose 2.5% to $138.2B, with Consumer up 3.8% and Business down 1.6%, while equipment costs rose 11%. Consolidated net income slipped to $17.6B from $17.9B, including $1.7B of severance charges and a pension remeasurement loss, and adjusted EBITDA rose to $50.0B. Operating cash flow was $37.1B (helped by lower cash taxes), capital spending $17.0B and dividends $11.5B. Total debt rose to $158.2B from $144.0B, while cash, cash equivalents and restricted cash increased by $14.9B.",
+  "risks": [
+    "Aggressive competitor pricing and slowing wireless customer growth could pressure share and margins.",
+    "Cyberattacks are a material threat, and a nation-state actor (Salt Typhoon) accessed parts of the network in 2024.",
+    "Tariffs, weaker economic conditions and government workforce cuts could raise costs or reduce demand.",
+    "A sustained decline in a unit's revenue and earnings could lead to another impairment charge."
+  ],
+  "view": "The filing supports the stock looking inexpensive on earnings and cash flow, consistent with Undervalued. However, revenue has barely grown over several years, debt is very large and 2025 cash flow had a tax tailwind, so some discount may be deserved and the Low confidence is appropriate."
+}

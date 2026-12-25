@@ -1,0 +1,13 @@
+{
+  "filed": "2026-02-24",
+  "source": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+  "business": "Chevron is an integrated energy company that earns money by producing and selling crude oil and natural gas (upstream) and by refining and marketing fuels, lubricants and chemicals (downstream). Upstream drives most of the profit.",
+  "financials": "Net income has fallen for three years, from $35.5 billion in 2022 to $21.4 billion, $17.7 billion and then $12.3 billion in 2025, when upstream earned $12.8 billion, downstream $3.0 billion and other items lost $3.5 billion. Cash flow from operations was $33.9 billion against $17.3 billion of capital spending in 2025. Debt rose to $50.7 billion from $32.8 billion and equity to $186.5 billion from $152.3 billion; the filing index lists a Hess acquisition note, but the extract gives no detail on it. Trailing figures to September 2026 show net income of $27.0 billion and free cash flow of $34.1 billion, far above 2025 levels.",
+  "risks": [
+    "Results depend heavily on oil and gas prices, which Chevron does not control and which can also trigger asset impairments.",
+    "The business shrinks if Chevron cannot replace the reserves it produces through projects, exploration or acquisitions.",
+    "Operations can be disrupted by storms, conflict and political events, with the filing naming the Middle East, Russia-Ukraine and Venezuela.",
+    "Decommissioning liabilities for previously sold assets can return to Chevron if the buyer defaults."
+  ],
+  "view": "The filing is consistent with a Low-confidence Fairly valued rating, since earnings swing with commodity prices. Trailing earnings are more than double 2025 net income, so the P/E of about 15 would be far higher on 2025 earnings; if the recent jump is cyclical, the $225.78 fair value may be too high against the $209.73 price. The extract does not explain what drove the 2026 increase."
+}
