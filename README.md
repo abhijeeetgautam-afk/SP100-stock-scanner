@@ -42,6 +42,8 @@ growth, thresholds) are at the top of [scanner/valuation.py](scanner/valuation.p
 
 Requires Python 3.10+ and no third-party packages. SEC requires a contact email on automated requests.
 
+On Windows, double-click [Launch Stock Scanner.bat](Launch%20Stock%20Scanner.bat) to open the dashboard locally.
+
 ```powershell
 $env:SEC_CONTACT_EMAIL = "you@example.com"
 python -m scanner.build                 # all stocks, writes docs/data/stocks.json
